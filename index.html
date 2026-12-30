@@ -11,41 +11,42 @@
 <body>
   <main id="panel">
     <header>
-      <h1>Polskie firmy defense tech i dual use</h1>
+      <h1 data-t="heading">Polskie firmy defense tech i dual use</h1>
+      <a id="lang" href="?lang=en" lang="en" hreflang="en">English</a>
     </header>
     <section id="browse">
       <div class="controls">
-        <label class="field">Szukaj
+        <label class="field"><span data-t="search">Szukaj</span>
           <input id="search" type="search" placeholder="Nazwa, miasto, produkt" autocomplete="off">
         </label>
-        <div id="types" role="group" aria-label="Rodzaj firmy"></div>
-        <div id="sectors" role="group" aria-label="Sektor"></div>
+        <div id="types" role="group" aria-label="Rodzaj firmy" data-t-label="typeGroup"></div>
+        <div id="sectors" role="group" aria-label="Sektor" data-t-label="sectorGroup"></div>
         <div class="selects">
-          <label class="field">Województwo
-            <select id="woj"><option value="">Cała Polska</option></select>
+          <label class="field"><span data-t="voivodeship">Województwo</span>
+            <select id="woj"><option value="" data-t="allPoland">Cała Polska</option></select>
           </label>
-          <label class="field">Własność
-            <select id="owner"><option value="">Dowolna</option></select>
+          <label class="field"><span data-t="ownership">Własność</span>
+            <select id="owner"><option value="" data-t="anyOwnership">Dowolna</option></select>
           </label>
         </div>
       </div>
       <div class="bar">
         <strong id="count" aria-live="polite"></strong>
-        <button id="clear" type="button">Wyczyść filtry</button>
-        <button id="csv" type="button">Pobierz CSV</button>
+        <button id="clear" type="button" data-t="clear">Wyczyść filtry</button>
+        <button id="csv" type="button" data-t="csv">Pobierz CSV</button>
       </div>
       <p id="jobs-note" class="about" hidden></p>
       <ul id="list"></ul>
-      <p class="about">Defense tech: główna działalność dla wojska i służb. Dual use: technologia cywilna z udokumentowanym zastosowaniem wojskowym. Dane z publicznych źródeł, stan na grudzień 2026. Lista nie jest kompletna.</p>
+      <p class="about" data-t="about">Defense tech: główna działalność dla wojska i służb. Dual use: technologia cywilna z udokumentowanym zastosowaniem wojskowym. Dane z publicznych źródeł, stan na grudzień 2026. Lista nie jest kompletna.</p>
     </section>
     <article id="detail" hidden></article>
   </main>
   <div id="stage">
-    <div id="modes" role="group" aria-label="Co pokazuje mapa">
-      <button type="button" data-mode="firms">Firmy <b></b></button>
-      <button type="button" data-mode="jobs">Oferty pracy <b></b></button>
+    <div id="modes" role="group" aria-label="Co pokazuje mapa" data-t-label="modeGroup">
+      <button type="button" data-mode="firms"><span data-t="firms">Firmy</span> <b></b></button>
+      <button type="button" data-mode="jobs"><span data-t="jobs">Oferty pracy</span> <b></b></button>
     </div>
-    <div id="map" role="region" aria-label="Mapa"></div>
+    <div id="map" role="region" aria-label="Mapa" data-t-label="map"></div>
   </div>
   <script type="module" src="/src/main.ts"></script>
 </body>

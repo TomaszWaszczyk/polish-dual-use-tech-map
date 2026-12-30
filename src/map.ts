@@ -5,7 +5,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import mask from './data/mask.json';
 import voivodeships from './data/voivodeships.json';
 import type { MapPoint } from './jobs';
-import { plural } from './text';
+import type { Lang, Texts } from './i18n';
 
 // MapLibre 6 ładuje worker z osobnego modułu; Vite musi podać jego adres po zbudowaniu.
 maplibregl.setWorkerUrl(workerUrl);
@@ -23,16 +23,18 @@ const FALLBACK: StyleSpecification = {
 };
 
 /** Bez podkładu z sieci mapa nadal pokazuje województwa i firmy. */
-async function loadStyle(): Promise<StyleSpecification> {
+async function loadStyle(lang: Lang): Promise<StyleSpecification> {
   try {
     const res = await fetch(STYLE_URL, { signal: AbortSignal.timeout(8000) });
     if (!res.ok) throw new Error(String(res.status));
     const style = (await res.json()) as StyleSpecification;
-    // Nazwy po polsku; etykiety państw i województw tylko przeszkadzałyby w czytaniu mapy.
+    // Nazwy w języku strony; etykiety państw i województw tylko przeszkadzałyby w czytaniu mapy.
     style.layers = style.layers.filter((l) => !/^(label|place)_(state|country)/.test(l.id));
     for (const l of style.layers) {
       if (l.type === 'symbol' && ['place', 'water_name', 'waterway'].includes(l['source-layer'] ?? '')) {
-        l.layout = { ...l.layout, 'text-field': ['coalesce', ['get', 'name:pl'], ['get', 'name']] };
+        // Angielskie nazwy wsi i dzielnic w OSM bywają dosłownymi tłumaczeniami, więc zostają tylko dla miast i wód.
+        const key = l['source-layer'] === 'place' && !l.id.startsWith('label_city') ? 'name:pl' : `name:${lang}`;
+        l.layout = { ...l.layout, 'text-field': ['coalesce', ['get', key], ['get', 'name']] };
       }
     }
     return style;
@@ -66,11 +68,11 @@ export interface MapView {
   reset(): void;
 }
 
-export async function createMap(container: HTMLElement, on: MapHandlers): Promise<MapView> {
+export async function createMap(container: HTMLElement, lang: Lang, t: Texts, on: MapHandlers): Promise<MapView> {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const map: MlMap = new maplibregl.Map({
     container,
-    style: await loadStyle(),
+    style: await loadStyle(lang),
     bounds: BOUNDS,
     fitBoundsOptions: { padding: padding() },
     minZoom: 4,
@@ -78,7 +80,7 @@ export async function createMap(container: HTMLElement, on: MapHandlers): Promis
     dragRotate: false,
     pitchWithRotate: false,
     attributionControl: { compact: true },
-    locale: { 'NavigationControl.ZoomIn': 'Przybliż', 'NavigationControl.ZoomOut': 'Oddal' },
+    locale: { 'NavigationControl.ZoomIn': t.zoomIn, 'NavigationControl.ZoomOut': t.zoomOut },
   });
   if (matchMedia('(max-width: 760px)').matches) {
     map.once('load', () => container.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'));
@@ -91,7 +93,7 @@ export async function createMap(container: HTMLElement, on: MapHandlers): Promis
   map.addSource('woj', {
     type: 'geojson',
     data: voivodeships as GeoJSON.FeatureCollection,
-    attribution: 'Granice: Natural Earth',
+    attribution: 'Natural Earth',
   });
   map.addLayer({ id: 'woj-active', type: 'fill', source: 'woj', filter: ['==', ['get', 'name'], ''],
     paint: { 'fill-color': '#e9b93f', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.4, 11, 0.08] } });
@@ -114,7 +116,6 @@ export async function createMap(container: HTMLElement, on: MapHandlers): Promis
   const markers = new Map<string, Marker>();
   let selected = '';
   let mode: Mode = 'firms';
-  const unit = (n: number): string => `${n} ${plural(n, mode)}`;
 
   function clusterEl(clusterId: number, count: number, defense: number, at: [number, number]): HTMLElement {
     const el = document.createElement('button');
@@ -122,7 +123,7 @@ export async function createMap(container: HTMLElement, on: MapHandlers): Promis
     el.className = 'cluster';
     el.style.width = el.style.height = `${size}px`;
     el.style.setProperty('--share', `${(defense / count) * 100}%`);
-    el.setAttribute('aria-label', `${unit(count)}, w tym defense tech: ${defense}. Przybliż`);
+    el.setAttribute('aria-label', t.cluster(count, defense, mode));
     const n = document.createElement('span');
     n.textContent = String(count);
     el.append(n);
@@ -141,7 +142,7 @@ export async function createMap(container: HTMLElement, on: MapHandlers): Promis
   function pinEl(id: string, name: string, type: string, weight: number, at: [number, number]): HTMLElement {
     const el = document.createElement('button');
     el.className = `pin ${type}`;
-    const text = mode === 'jobs' ? `${name}: ${unit(weight)}` : name;
+    const text = mode === 'jobs' ? `${name}: ${t.count(weight, mode)}` : name;
     el.setAttribute('aria-label', text);
     const label = document.createElement('span');
     label.textContent = text;

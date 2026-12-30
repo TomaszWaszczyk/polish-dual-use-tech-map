@@ -1,7 +1,9 @@
 import { expect, it } from 'vitest';
 import raw from '../src/data/companies.json';
+import english from '../src/data/companies.en.json';
 import jobs from '../src/data/jobs.json';
 import woj from '../src/data/voivodeships.json';
+import { VOIVODESHIPS_EN } from '../src/i18n';
 import { OWNERSHIP, SECTORS, TYPES } from '../src/types';
 import type { JobsFile } from '../src/jobs';
 import type { Company } from '../src/types';
@@ -44,4 +46,14 @@ it('has job offers that point to known companies and real links', () => {
     for (const p of o.places) expect(rings.has(p.voivodeship), `${o.companyId}: ${p.city}`).toBe(true);
   }
   for (const id of Object.keys(jobs.careers)) expect(ids).toContain(id);
+});
+
+it('has a complete English translation', () => {
+  const en = english as Record<string, { description: string; products: string[] }>;
+  expect(Object.keys(en).sort()).toEqual(companies.map((c) => c.id).sort());
+  for (const c of companies) {
+    expect(en[c.id].description, c.id).toBeTruthy();
+    expect(en[c.id].products.filter(Boolean), c.id).toHaveLength(c.products.length);
+  }
+  for (const name of rings.keys()) expect(VOIVODESHIPS_EN, name).toHaveProperty(name);
 });

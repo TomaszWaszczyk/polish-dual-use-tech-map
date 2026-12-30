@@ -1,0 +1,1518 @@
+{
+  "4experience": {
+    "description": "Developer of VR, AR and 3D applications that prepared VR training for the NATO EOD Centre of Excellence. It participates in the AUTOMINA project under the PERUN programme, concerning unmanned mine-laying.",
+    "products": [
+      "VR mine clearance training (EOD)",
+      "VR training simulators",
+      "AR applications for maintenance"
+    ]
+  },
+  "advanced-protection-systems-aps": {
+    "description": "Manufacturer of 3D MIMO radars and drone detection and neutralisation systems. In January 2026 it signed one of the contracts under the SAN counter-drone programme.",
+    "products": [
+      "SKYctrl counter-drone system",
+      "FIELDctrl radars",
+      "CyView C2 command software"
+    ]
+  },
+  "air-pol": {
+    "description": "Manufacturer of military parachutes and rescue equipment for aviation. In November 2026 MILDAT announced the acquisition of 100% of the company's shares.",
+    "products": [
+      "AD-2000 airborne assault parachute",
+      "Feniks Military parachutes",
+      "SK-94 and S-4 rescue parachutes",
+      "SH-29 drogue parachute",
+      "SOKÓŁ parachute jump simulator"
+    ]
+  },
+  "airbus-poland": {
+    "description": "Formerly PZL “Warszawa-Okęcie”, now part of the Airbus group. It manufactures aerostructures and electrical harnesses for passenger aircraft and services the Polish Air Force's fleet of PZL-130 Orlik trainer aircraft.",
+    "products": [
+      "maintenance of PZL-130 Orlik aircraft",
+      "A330 aerostructures",
+      "A320 and A330 electrical harnesses",
+      "C295 fuselage components"
+    ]
+  },
+  "ala-com": {
+    "description": "Privately owned company with Polish capital that designs unmanned aerial and surface systems as well as weapons. At MSPO 2026 it showed the A2 Harpun unmanned catamaran.",
+    "products": [
+      "Husaria strike drone",
+      "Pika interceptor drones",
+      "Harpun unmanned surface vehicles"
+    ]
+  },
+  "alnet-systems": {
+    "description": "Developer of software for managing large-scale video surveillance systems. It offers it for, among others, military facilities, state borders and critical infrastructure.",
+    "products": [
+      "NetStation – video management system (VMS)",
+      "Video analytics and object detection modules",
+      "Facial recognition"
+    ]
+  },
+  "amz-kutno": {
+    "description": "Manufacturer of special-purpose bodies, ambulances, cash-in-transit vehicles and military vehicles. It supplies the Polish Armed Forces with Kleszcz light armoured reconnaissance carriers.",
+    "products": [
+      "Kleszcz (Bóbr-3) reconnaissance carrier",
+      "Tur armoured vehicle",
+      "Ambulances",
+      "Cash-in-transit vehicles"
+    ]
+  },
+  "andropol": {
+    "description": "Manufacturer of fabrics, including uniform fabrics for the Polish Armed Forces, police, border guard and fire service, as well as for foreign military customers. It also produces medical and bed linen fabrics.",
+    "products": [
+      "Uniform fabrics",
+      "Multifunctional fabrics",
+      "Medical fabrics"
+    ]
+  },
+  "apptimia": {
+    "description": "Research and development company creating software for unmanned systems, object detection and geospatial reconnaissance. It also offers STANAG-compliant payload integration and counter-drone demonstrators.",
+    "products": [
+      "ApptiGEO",
+      "Custom ground control stations (GCS)",
+      "Onboard AI modules for object detection",
+      "C-UAV demonstrators"
+    ]
+  },
+  "ares-shield-ai": {
+    "description": "Early-stage startup (TRL 4 in 2026) developing a platform to protect satellites against threats using AI and high-power microwaves. It plans an orbital demonstration for 2029.",
+    "products": [
+      "ARES Shield defence platform",
+      "Sentinel Space Layer",
+      "HPM microwave effectors"
+    ]
+  },
+  "arex": {
+    "description": "WB Group company operating in the rail, electromobility and defence industries. For the military it develops remote weapon modules, weapon control systems and training systems.",
+    "products": [
+      "ZMU-05 remote weapon module",
+      "ZU-23-2 gun modernisation package",
+      "Training systems"
+    ]
+  },
+  "arlen": {
+    "description": "Manufacturer of specialist uniforms and protective clothing for the military, police and border guard. Listed on the Warsaw Stock Exchange since 2025; its main customers are the Regional Logistics Bases.",
+    "products": [
+      "128Z/MON protective clothing",
+      "Tank crew coverall",
+      "Pilot jackets",
+      "Mountain infantry rucksacks",
+      "Bulletproof vests"
+    ]
+  },
+  "ascs": {
+    "description": "Manufacturer of networked IP communication systems: intercoms, video door phones and loudspeakers. According to the company, the V-Cast system has been deployed in, among others, military units, the Border Guard and prisons.",
+    "products": [
+      "V-Cast – communication server",
+      "IP intercoms and video intercoms",
+      "IP loudspeakers",
+      "V-Cast Console dispatcher station"
+    ]
+  },
+  "asseco-poland": {
+    "description": "Software producer listed on the Warsaw Stock Exchange that also carries out projects for the defence ministry. In 2022 it delivered Mayfly unmanned aerial vehicles to the Polish Armed Forces; it also offers its own ground control station software.",
+    "products": [
+      "Asseco Ground Control Software",
+      "Asseco Ground Control Station",
+      "Mayfly UAV",
+      "Geoserwer 2"
+    ]
+  },
+  "atena-nano": {
+    "description": "Manufacturer of thermal insulation, fire-resistant and anti-corrosion nanocoatings. In the government database of the defence industry it also offers coatings for thermal camouflage.",
+    "products": [
+      "APM thermal insulation coatings",
+      "Thermal camouflage",
+      "APM FIRE fire-resistant coatings"
+    ]
+  },
+  "atende": {
+    "description": "Integrator of networks, data centres and cybersecurity listed on the Warsaw Stock Exchange, with an offering for defence. Member of a consortium supplying data centres to the Polish Armed Forces under the SAFE programme.",
+    "products": [
+      "Network infrastructure",
+      "Cybersecurity",
+      "Data centres and private cloud",
+      "ThinkLogical Matrix system deployments"
+    ]
+  },
+  "autobox-innovations": {
+    "description": "Company that manufactures, overhauls and modernises special-purpose vehicles, mainly military ones. It is modernising Star 266 trucks to the Star 266M2 standard for the Polish Armed Forces.",
+    "products": [
+      "Star 266M2 modernisation",
+      "Special-purpose vehicles",
+      "AH 20.44 off-road vehicle"
+    ]
+  },
+  "autocomp-management": {
+    "description": "Manufacturer of simulators and training systems for the military and uniformed services. In 2025 it signed a contract to supply six sets of Leopard 2PLM1 tank simulators to the Polish Armed Forces.",
+    "products": [
+      "ŚNIEŻNIK training system",
+      "JASKIER simulator of the Rosomak wheeled armoured personnel carrier",
+      "Leopard 2PLM1 tank simulators"
+    ]
+  },
+  "barwa-kielce": {
+    "description": "Manufacturer of paints and coatings, including camouflage sets with controlled infrared emissivity. The products hold certificates of conformity with the NO-80-A200:2021 standard issued by WITI.",
+    "products": [
+      "BW400 camouflage paint sets",
+      "BW420 direct camouflage system",
+      "BWE410 flexible coatings",
+      "BP450-1000/N anti-corrosion primer"
+    ]
+  },
+  "barwa-system": {
+    "description": "Manufacturer of metal ceilings and cladding that developed MEPS, a modular system for protection against the effects of explosions. It offers fixed and mobile barriers for tactical protection and vehicle protection.",
+    "products": [
+      "MEPS blast protection system",
+      "MEPS-MB mobile barriers",
+      "EXR panels and facades"
+    ]
+  },
+  "bc-arms": {
+    "description": "Manufacturer of hard ballistic plates and soft ballistic inserts based near Wolsztyn, using Polish ceramics. It supplies its products to, among others, the National Revenue Administration and the Prison Service.",
+    "products": [
+      "Warrior ballistic plates",
+      "Patrol ballistic inserts",
+      "Archangel line",
+      "Desdrone counter-drone ammunition (in development)"
+    ]
+  },
+  "bellare": {
+    "description": "Manufacturer of micro-class unmanned aerial vehicles with its own research and development department. According to the government database of the defence industry, its systems are used by the armed forces.",
+    "products": [
+      "OGAR-3 reconnaissance drone",
+      "RAFI training and reconnaissance drone"
+    ]
+  },
+  "belma": {
+    "description": "PGZ Group company with traditions dating back to 1868. It produces anti-tank mines, fuzes, warheads for unmanned aerial vehicles and components of the Baobab-K mine-laying system.",
+    "products": [
+      "MPB-ZN and MR-123 anti-tank mines",
+      "Launchers and cassettes of the Baobab-K system",
+      "Warheads for UAVs",
+      "Fuzes"
+    ]
+  },
+  "bit": {
+    "description": "Integrator of ICT systems and special-purpose vehicles for the military and security services, with a branch in Białystok. It offers its own systems for the circulation and registration of classified documents.",
+    "products": [
+      "BIT SEOD (classified document workflow)",
+      "BIT RMN (register of classified materials)",
+      "Special-purpose vehicles"
+    ]
+  },
+  "blue-armada-robotics": {
+    "description": "Startup using unmanned surface vehicles for inspection and data collection at sea. Selected for the NATO DIANA programme in the area of critical infrastructure and logistics.",
+    "products": [
+      "Arctos 1 unmanned surface vehicle",
+      "offshore wind farm inspections",
+      "beyond-visual-line-of-sight mission autonomy"
+    ]
+  },
+  "bto": {
+    "description": "Designer and manufacturer of battery packs and power systems for industrial, special and defence applications. It operates mainly as an OEM supplier, including power supplies for divers' equipment.",
+    "products": [
+      "Custom lithium-ion packs",
+      "Batteries for military applications",
+      "Batteries for one-way drones",
+      "Cases for transporting damaged batteries"
+    ]
+  },
+  "bumar-labedy": {
+    "description": "PGZ Group company engaged in the production, overhaul and modernisation of tanks and support vehicles. Production of K2PL tanks is planned at the plant.",
+    "products": [
+      "PT-91 Twardy tank",
+      "WZT-3M and WZT-4 armoured recovery vehicles",
+      "Modernisation of Leopard 2A4 tanks",
+      "ERAWA reactive armour"
+    ]
+  },
+  "bzb-uas": {
+    "description": "Designer and manufacturer of AI-supported unmanned aerial vehicles for surveying, forestry and agriculture. In the government database of the defence industry it also offers reconnaissance systems and a backpack FPV drone kit.",
+    "products": [
+      "ekoSKY hybrid UAV",
+      "Koliber 2.0 VTOL drone",
+      "BX8 multirotor",
+      "VESPULA backpack FPV drone kit"
+    ]
+  },
+  "cdex": {
+    "description": "Developer of a cyber range platform for training security teams, offered to, among others, the military and public administration. The project was started in 2016 at Vector Synergy and was spun off into a separate company in 2022.",
+    "products": [
+      "CDeX (Cyber Defence eXercise Platform)"
+    ]
+  },
+  "centrum-techniki-okretowej-cto": {
+    "description": "Research and design centre for ship technology. It carries out model tests and calculations for merchant ships and warships, as well as environmental testing of armaments and electronics.",
+    "products": [
+      "ship model testing",
+      "CFD and FEM calculations",
+      "propeller and rudder design",
+      "environmental testing of products"
+    ]
+  },
+  "cloudferro": {
+    "description": "Provider of cloud computing and satellite data repositories for, among others, ESA and EUMETSAT. For defence needs it offers BASTION mobile data centres and holds third-degree industrial security certificates.",
+    "products": [
+      "CREODIAS",
+      "BASTION mobile data centres",
+      "Earth observation data repositories",
+      "Public and private cloud"
+    ]
+  },
+  "collins-aerospace-goodrich-aerospace-poland": {
+    "description": "Collins Aerospace (RTX) company with plants in Krosno and Tajęcina. It manufactures aircraft landing gear components for civil and military aircraft, including the F-16 and F-35.",
+    "products": [
+      "aircraft landing gear components",
+      "landing gear components for the F-16 and F-35"
+    ]
+  },
+  "comp": {
+    "description": "Technology group listed on the Warsaw Stock Exchange and owner of Enigma SOI. A consortium led by Enigma supplies the Polish Armed Forces with containerised and vehicle-mounted data centres under the SAFE programme.",
+    "products": [
+      "Cryptographic systems (through Enigma SOI)",
+      "Containerised and vehicle-mounted data centres for the military"
+    ]
+  },
+  "creotech-instruments": {
+    "description": "Manufacturer and integrator of small satellites based on the HyperSat platform. It is delivering the Mikroglob observation constellation to the Polish Ministry of National Defence under a December 2024 contract with the Armament Agency worth approx. PLN 557 million gross.",
+    "products": [
+      "HyperSat satellite platform",
+      "Mikroglob observation satellites",
+      "CAMILA constellation",
+      "PIAST satellite platforms"
+    ]
+  },
+  "creotech-quantum": {
+    "description": "Quantum technology company spun off from Creotech Instruments, listed on the Warsaw Stock Exchange since April 2026. It is developing a hybrid QKD and post-quantum cryptography system intended for, among others, defence.",
+    "products": [
+      "Hybrid QKD/PQC system",
+      "Control and measurement systems for quantum computers",
+      "White Rabbit time synchronisation systems"
+    ]
+  },
+  "crist": {
+    "description": "Shipyard specialising in offshore vessels and marine structures. A subcontractor in the Miecznik programme, under which it built the bow block of the frigate Wicher.",
+    "products": [
+      "offshore vessels",
+      "ship and marine structures",
+      "bow block of the frigate Wicher (Miecznik programme)"
+    ]
+  },
+  "datawalk": {
+    "description": "Developer of a platform for linking and analysing data, used among others by the Polish Police. In December 2025 the company signed a cooperation agreement with the Cyberspace Defence Forces Component Command.",
+    "products": [
+      "DataWalk analytics platform",
+      "Graph analysis and enterprise knowledge graph"
+    ]
+  },
+  "defence-hub": {
+    "description": "NewConnect-listed company, formerly the game publisher Klabater, developing MACS, a mobile counter-drone system based on AI models and sensor data fusion. The product is at the development stage, with commercialisation planned for 2027.",
+    "products": [
+      "MACS counter-drone system",
+      "AI/ML drone detection module",
+      "Sensor data fusion software"
+    ]
+  },
+  "demarko": {
+    "description": "Manufacturer of semi-trailers, trailers and special-purpose vehicles. It produces ST775-20W low-loader semi-trailers for the military Jak tank transporter sets; in 2026 it began cooperating with Ponar Wadowice.",
+    "products": [
+      "ST775-20W low-loader semi-trailer",
+      "Modular semi-trailers",
+      "Bodies for military vehicles"
+    ]
+  },
+  "dezamet": {
+    "description": "PGZ Group company producing artillery, mortar and grenade launcher ammunition. It is carrying out the RAMPUP4DEZAMET project under the EU's ASAP programme.",
+    "products": [
+      "Artillery ammunition",
+      "Mortar ammunition",
+      "Grenade launcher ammunition"
+    ]
+  },
+  "dgt": {
+    "description": "Manufacturer of telecommunications equipment and software with its own production line in Straszyn. It mainly serves critical infrastructure and its offering includes a tactical switchboard.",
+    "products": [
+      "DGT 7508EL tactical switchboard",
+      "DGT MCS dispatch communication system",
+      "DGT SWW softswitch",
+      "DGT RGW radio gateways"
+    ]
+  },
+  "digitex": {
+    "description": "Manufacturer of networked public alert and warning systems: electronic sirens, controllers and software. It offers its solutions to the fire service, crisis management bodies and military bases.",
+    "products": [
+      "DSE electronic sirens",
+      "digitexWAVE – public warning software",
+      "Siren controllers"
+    ]
+  },
+  "dobrowolski": {
+    "description": "Manufacturer of municipal and airport vehicles, tankers and semi-trailers. It supplies the military with semi-trailers for carrying tanks in Traszka sets; its majority shareholder is Elbo.",
+    "products": [
+      "DOB70W low-loader semi-trailer",
+      "Fuel tankers",
+      "Airport and municipal vehicles"
+    ]
+  },
+  "elektrotim": {
+    "description": "Company carrying out electrical installations, airfield systems and security systems. According to the company, its Aquila platform integrates sensors along more than 400 km of border in the areas of the Podlaski and Nadbużański Border Guard Units.",
+    "products": [
+      "Aquila – PSIM platform",
+      "Security and border protection systems",
+      "Airfield systems"
+    ]
+  },
+  "elproma": {
+    "description": "Manufacturer of telemetry and IoT devices and time servers for the energy, telecommunications and defence sectors. The company presented its FOS6 fibre-optic seismograph to the military during the NATO CWIX 2025 exercise.",
+    "products": [
+      "FOS6/FOSREM – fibre-optic seismograph",
+      "ARGOS – GNSS interference monitoring",
+      "NTS time servers",
+      "Telemetry devices"
+    ]
+  },
+  "enamor": {
+    "description": "Integrator of marine electronics, navigation and automation that originated at the maritime university in Gdynia. It carries out projects for the Polish Navy, public administration and the shipbuilding industry.",
+    "products": [
+      "integrated navigation systems",
+      "maritime communication systems",
+      "VTS vessel traffic service systems",
+      "critical infrastructure protection"
+    ]
+  },
+  "enigma-soi": {
+    "description": "Subsidiary of the listed company Comp S.A. and manufacturer of CompCrypt cryptographic devices for protecting classified information. In May 2026 it concluded contracts with the Armed Forces Cyberspace Resources Centre under the SAFE programme.",
+    "products": [
+      "ETA-MSZ and ETA-BSZ IP encryptors",
+      "Post-quantum IP encryptor",
+      "Public key infrastructure (CenCert)"
+    ]
+  },
+  "entire-m-helikon-tex-direct-action": {
+    "description": "Owner of the Helikon-Tex and Direct Action tactical clothing and gear brands, with facilities in Błonie near Miękinia. Direct Action products have been purchased by Polish special forces units.",
+    "products": [
+      "Direct Action Spitfire vest",
+      "Helikon-Tex tactical clothing",
+      "Backpacks and pouches"
+    ]
+  },
+  "etc-pzl-aerospace-industries": {
+    "description": "Manufacturer of simulators for aviation, the military, police and emergency services. In September 2026 the US company ETC sold the business to the Polish company Polsport.",
+    "products": [
+      "Ejection seat simulators",
+      "Flight simulators",
+      "Black Hawk simulator for Police aviation",
+      "Crisis management simulators"
+    ]
+  },
+  "etronika": {
+    "description": "Designs and manufactures optical and optoelectronic systems, mainly for the defence sector: thermal imaging cameras, laser rangefinders, observation turrets and sights.",
+    "products": [
+      "GOSK and KOT-1 observation turrets",
+      "KTD Kumak-2 and Skakun cameras",
+      "SO Hydra all-round observation system",
+      "KDT fire control system"
+    ]
+  },
+  "eurotech": {
+    "description": "Manufacturer of unmanned aerial systems and mobile equipment for the oil industry. For years it has been flying aerial targets for the training of air defence forces.",
+    "products": [
+      "HAASTA multi-purpose UAV",
+      "Vermin aerial target drones",
+      "MJ-7 Szogun target drone"
+    ]
+  },
+  "exatel": {
+    "description": "Telecommunications operator wholly owned by the State Treasury, providing communication and cybersecurity services. It holds a licence from the Ministry of the Interior and Administration to manufacture and trade in military and police products, as well as EU and NATO industrial security certificates.",
+    "products": [
+      "Fibre-optic network and data transmission",
+      "Cybersecurity services",
+      "Satellite teleport"
+    ]
+  },
+  "exence": {
+    "description": "IT company serving industry as well as NATO and the defence sector, including in military logistics and ISR. It holds AQAP 2110 certification and a laboratory with NATO RESTRICTED accreditation.",
+    "products": [
+      "Military logistics systems",
+      "ISR solutions",
+      "Integrated logistics support",
+      "Software integration laboratory (SIL)"
+    ]
+  },
+  "eycore": {
+    "description": "Manufacturer of satellite SAR radars, founded by people associated with Advanced Protection Systems. In May 2026 the EYCORE-1 satellite reached orbit; the offering is aimed at, among others, government institutions and armed forces.",
+    "products": [
+      "Eycore SAR Payload radar module",
+      "EYCORE-1 satellite",
+      "Integrated SAR satellites"
+    ]
+  },
+  "fabryka-broni-lucznik": {
+    "description": "Small arms manufacturer belonging to the PGZ Group. The current company was established in 2000 and continues the traditions of the Radom arms factory of 1925.",
+    "products": [
+      "MSBS Grot carbine",
+      "MPS pistols"
+    ]
+  },
+  "farada-group": {
+    "description": "Manufacturer and integrator of medium- and long-range VTOL unmanned aerial vehicles, controlled by JRH ASI. In March 2026 it signed an agreement with WITU for the Wartownik site protection system.",
+    "products": [
+      "Wartownik drone system",
+      "long-range VTOL unmanned aerial vehicles",
+      "Manta surface drone (cooperation with Łukasiewicz – WIT)"
+    ]
+  },
+  "fibrain": {
+    "description": "Manufacturer of optical fibres, cables and fibre-optic components for telecommunications. At the MSPO trade fair it offers fibre-optic spools for drones resistant to radio jamming.",
+    "products": [
+      "Optical fibres",
+      "Fibre-optic spools for drones",
+      "Fibre-optic cables"
+    ]
+  },
+  "filbico": {
+    "description": "Developer of IT systems for the Polish Armed Forces and security services, including solutions for secure data transfer between networks. In 2026 a supplier of a secure data exchange system under the SAFE programme.",
+    "products": [
+      "Secure data exchange system",
+      "Command support software",
+      "Air traffic management systems"
+    ]
+  },
+  "flaris": {
+    "description": "Developer of the FLARIS LAR 1 light jet. Together with the EDGE group of the United Arab Emirates, which in 2023 announced the purchase of a 50% stake, it developed the Sinyar LAR3P unmanned reconnaissance and combat aircraft.",
+    "products": [
+      "FLARIS LAR 1 jet",
+      "Sinyar LAR3P unmanned aerial vehicle"
+    ]
+  },
+  "flyfocus": {
+    "description": "Designer and manufacturer of unmanned aerial vehicles for the military, security services and civilian customers. In December 2026 it signed its first contract with the Polish Ministry of National Defence for Polaris reconnaissance drones.",
+    "products": [
+      "Polaris reconnaissance drone",
+      "CableGuard tethered system",
+      "Lemur drone"
+    ]
+  },
+  "flytronic": {
+    "description": "A WB Group company and a research and development centre for observation and reconnaissance systems based on unmanned aerial vehicles. It developed the FlyEye system.",
+    "products": [
+      "FlyEye mini UAV",
+      "FT5 tactical aerial platform",
+      "NSK mobile ground control station"
+    ]
+  },
+  "galvion-europe": {
+    "description": "The Polish company of the Canadian Galvion group, with a ballistic helmet plant in Gdańsk. The plant carries out assembly, finishing and testing of helmets for the armed forces of NATO states, including under NSPA orders.",
+    "products": [
+      "Caiman ballistic helmets",
+      "Viper helmets",
+      "Cortex EVO",
+      "Nerv Centr power system"
+    ]
+  },
+  "gispartner": {
+    "description": "A developer of GIS software based on its own iMap technology and an MSPO 2025 exhibitor. Its portfolio lists the National Safety Threat Map and the ISOK system, and it also supports the NSIS system of the Polish Space Agency.",
+    "products": [
+      "iMap platform",
+      "iMapCLOUD",
+      "National Safety Threat Map"
+    ]
+  },
+  "giss": {
+    "description": "A manufacturer of satellite terminals, including manpack and transportable ones, with its own research and development centre. It supplies equipment to the military and police, and in an EDF project it takes part in work on the European Protected Waveform.",
+    "products": [
+      "Cobalt and Opuncja satellite terminals",
+      "FlyAway mobile terminals",
+      "HUB-type stations",
+      "Containerised shooting ranges"
+    ]
+  },
+  "gmv-polska": {
+    "description": "The Polish branch of the GMV group, developing software for satellite control and orbit determination. It also offers command and situational awareness systems for the military; its customers include ESA, POLSA and the European Defence Agency.",
+    "products": [
+      "hifly, focusuite and flexplan",
+      "sstod – orbit determination",
+      "Socrates – joint situational picture",
+      "Talos – command and fire support",
+      "CSD Sierra – ISR products"
+    ]
+  },
+  "h-cegielski-poznan": {
+    "description": "A machinery industry plant controlled by PGZ. In 2026, together with WZM, it signed an agreement with BAE Systems concerning M88A2 Hercules vehicles; a merger with WZM is planned.",
+    "products": [
+      "Steel structures",
+      "Diesel engine parts and servicing",
+      "Blowers",
+      "Special production"
+    ]
+  },
+  "hertz-new-technologies": {
+    "description": "Representative and integrator of the HAWK multi-sensor counter-drone system for protecting the military, borders, airports and critical infrastructure. The system has been deployed at Zielona Góra-Babimost Airport.",
+    "products": [
+      "HAWK counter-drone system",
+      "HAWK NR1700 handheld neutraliser",
+      "HAWK HR50000 radar",
+      "HAWK C2 command software"
+    ]
+  },
+  "hertz-systems": {
+    "description": "A manufacturer of military GPS/GNSS receivers and the HAWK counter-drone system. It also offers GNSS interference monitoring, critical infrastructure protection and fleet monitoring for public services.",
+    "products": [
+      "Military GPS receivers (HGPST)",
+      "HAWK – counter-drone system",
+      "GIMS – GNSS interference monitoring",
+      "Fleet monitoring"
+    ]
+  },
+  "hornet-polskie-drony": {
+    "description": "A joint venture of the Air Force Institute of Technology (52%) and Boryszew (48%), producing armed unmanned aircraft. A production line was launched in Sochaczew; the registered office has not been confirmed.",
+    "products": [
+      "Hornet strike drones",
+      "unmanned combat aerial vehicles (BPSU)"
+    ]
+  },
+  "huta-czestochowa": {
+    "description": "A heavy plate manufacturer controlled by Węglokoks and the Military Property Agency. In April 2026 it announced that it had obtained a licence to manufacture and trade in products intended for military and police use.",
+    "products": [
+      "Armour plates",
+      "Ballistic plates",
+      "Heavy plates"
+    ]
+  },
+  "huta-stalowa-wola": {
+    "description": "A PGZ Group company producing artillery systems and combat vehicles. In December 2026 it presented another batch of 18 Borsuk infantry fighting vehicles. It has branches in Dęblin and Sanok (Autosan).",
+    "products": [
+      "Borsuk infantry fighting vehicle",
+      "Krab self-propelled gun-howitzer"
+    ]
+  },
+  "iceye-polska": {
+    "description": "The Polish company of the Finnish-Polish ICEYE group, an operator of SAR radar satellites. With WZŁ No. 1 it is delivering the MikroSAR programme for the Polish Armed Forces, and in Warsaw it runs a Satellite Technology Centre.",
+    "products": [
+      "SAR radar satellites",
+      "MikroSAR system",
+      "SAR imagery",
+      "Ground segment for satellite operations"
+    ]
+  },
+  "inphotech": {
+    "description": "Develops specialty optical fibres and photonic sensors. It offers solutions for the defence industry, including for border protection and the transmission of confidential data; it has exhibited at MSPO.",
+    "products": [
+      "Specialty optical fibres",
+      "Fibre-optic sensors",
+      "Border protection solutions"
+    ]
+  },
+  "interlab": {
+    "description": "A distributor of measurement equipment and DAS, DTS and FBG fibre-optic sensing systems for monitoring critical infrastructure and protecting borders. It names the Polish Ministry of National Defence and the National Police Headquarters among its clients.",
+    "products": [
+      "DAS distributed acoustic sensors",
+      "DTS distributed temperature sensors",
+      "FBG interrogators",
+      "Servicing and calibration of fibre-optic equipment"
+    ]
+  },
+  "invincible-machines": {
+    "description": "A startup developing an autonomous short-range kinetic system for countering FPV drones. It has been accepted into the 2027 edition of the NATO DIANA accelerator; the product is at the prototype stage.",
+    "products": [
+      "Rattlesnake counter-drone system"
+    ]
+  },
+  "is-wireless": {
+    "description": "A developer of software and complete private 5G/6G networks, including tactical networks for the military and emergency services. The company took part in the NATO DIANA programme.",
+    "products": [
+      "Private and tactical 5G/6G networks",
+      "Liquid RAN",
+      "MC-NIB – portable 4G/5G mission-critical communications network"
+    ]
+  },
+  "itti": {
+    "description": "An IT and research and development company carrying out projects in cybersecurity, space and defence. It participates in the CITADEL Range project on cyber defence ranges.",
+    "products": [
+      "CyberSec Quest",
+      "Software for the space sector",
+      "Cyber defence R&D work"
+    ]
+  },
+  "jelcz": {
+    "description": "A manufacturer of trucks and special chassis for the Polish Armed Forces, part of the PGZ Group. Jelcz chassis are used in the Wisła, Narew and Pilica programmes, among others.",
+    "products": [
+      "Military trucks",
+      "Chassis for specialised bodies"
+    ]
+  },
+  "jpbc": {
+    "description": "A Pietrucha Group company offering unmanned solutions for defence and security. In December 2026 it signed a contract with the military for 10-inch FPV drones.",
+    "products": [
+      "10-inch training and combat FPV drones"
+    ]
+  },
+  "kenbit": {
+    "description": "A manufacturer and integrator of communications, electronic warfare and command support systems for the land forces and the navy. Founded by former employees of the Military University of Technology.",
+    "products": [
+      "BMS HEKTOR",
+      "BITCOM on-board communication system",
+      "AWRS (radio access shelter)",
+      "AFRODYTA shipboard broadcast system"
+    ]
+  },
+  "krypton-polska": {
+    "description": "A manufacturer of hardware cryptographic systems for protecting classified information in IP networks. Together with Transbit it developed cryptographic devices for the Cyberspace Defence Forces, covered by contracts under the SAFE programme.",
+    "products": [
+      "KRYPTON K2 IP encryptor (Confidential)",
+      "KRYPTON K1 IP encryptor (Restricted)",
+      "KRYPTON K0 system",
+      "KRYPTON HSM2 module"
+    ]
+  },
+  "kubara-lamina": {
+    "description": "A manufacturer of microwave tubes and components for the military, power electronics and science. Together with ZM Tarnów and the Military University of Technology it developed a microwave system for neutralising drones.",
+    "products": [
+      "Microwave tubes",
+      "Magnetrons",
+      "Microwave switches",
+      "DroneBuster system"
+    ]
+  },
+  "leonardo-pzl-swidnik": {
+    "description": "A helicopter manufacturer of the Leonardo group, operating until March 2026 as WSK “PZL-Świdnik”. It is fulfilling a 2022 contract for 32 AW149 helicopters for the Polish Armed Forces.",
+    "products": [
+      "AW149 helicopter",
+      "AW109 TrekkerM helicopter",
+      "helicopter servicing and modernisation",
+      "aircraft structures"
+    ]
+  },
+  "linc-polska": {
+    "description": "A manufacturer, distributor and integrator of electronic security systems for critical infrastructure, industry and public institutions. At MSPO 2023 it presented iTower mobile towers for uniformed services.",
+    "products": [
+      "iTower – mobile surveillance towers",
+      "Fibre-optic perimeter protection",
+      "Integration of radars and thermal imaging cameras",
+      "Drone detection systems"
+    ]
+  },
+  "lubawa": {
+    "description": "A manufacturer of ballistic protection equipment, tents, EOD suits and vehicle covers for the military and uniformed services. A company listed on the Warsaw Stock Exchange and a supplier of vests to the Armament Agency.",
+    "products": [
+      "Bulletproof vests",
+      "EOD suits",
+      "Decontamination cabins",
+      "Tents and tent camps",
+      "Anti-RPG protective net"
+    ]
+  },
+  "lukasiewicz-piap": {
+    "description": "A state research institute producing mobile robots for the military and public services. In March 2025 it signed a contract with the Armament Agency for 96 Tarantula reconnaissance robots.",
+    "products": [
+      "Tarantula reconnaissance robot (PIAP Fenix)",
+      "PIAP Gryf EOD robot",
+      "IBIS robot",
+      "HUNTeR unmanned ground vehicle"
+    ]
+  },
+  "macro-system": {
+    "description": "An IT and electronics company developing unmanned ground vehicles. The Armament Agency ordered its Goblin vehicles for about PLN 37 million, with deliveries in 2027.",
+    "products": [
+      "Goblin unmanned ground combat vehicle",
+      "Universal Land Carrier (UNL)",
+      "GNOM ground-based loitering munition"
+    ]
+  },
+  "markos": {
+    "description": "A manufacturer of composite products and work, rescue and patrol boats. It supplied MK-500 and MK-790 RIB boats for the ship ORP Ślązak.",
+    "products": [
+      "MK-500 and MK-790 RIB boats",
+      "patrol and boarding boats",
+      "rescue boats",
+      "composite hulls and components"
+    ]
+  },
+  "maskpol": {
+    "description": "A Polska Grupa Zbrojeniowa company producing helmets and bulletproof vests as well as contamination protection equipment. In 2026 it concluded contracts for about 300,000 HBT-02 helmets and 200,000 sets of KKZ-01/K4 vests.",
+    "products": [
+      "HBT-02 combat helmet",
+      "KKZ-01 bulletproof vest",
+      "MP-6 gas mask",
+      "FP-WIKA-CBRN filter canister"
+    ]
+  },
+  "mediarecovery": {
+    "description": "A digital forensics and cybersecurity company from Katowice, part of the Dutch DataExpert group since 2024. In 2026 it was the supplier of a mobile cybersecurity laboratory for the military under the SAFE programme.",
+    "products": [
+      "Mobile cybersecurity laboratory",
+      "Digital forensics laboratory",
+      "Special vehicle conversions",
+      "SOC as a Service"
+    ]
+  },
+  "mesko": {
+    "description": "An ammunition and missile manufacturer of the PGZ Group, operating since 1924. In August 2026 it concluded a contract worth PLN 8 billion with the Armament Agency for Piorun sets.",
+    "products": [
+      "Piorun man-portable air-defence missile system",
+      "Spike anti-tank guided missiles",
+      "Pirat missile",
+      "Small, medium and large calibre ammunition"
+    ]
+  },
+  "microamp-solutions": {
+    "description": "A manufacturer of infrastructure for private 5G mmWave networks for industry, logistics and defence. In 2026, through NATO DIANA, it obtained a UK Ministry of Defence contract for a system for operational trials.",
+    "products": [
+      "5G mmWave gNodeB base stations",
+      "5G mmWave radio modules",
+      "5G mmWave CPE terminals",
+      "Private 5G networks"
+    ]
+  },
+  "miilux-poland": {
+    "description": "A company based on the capital of the Finnish Miilux group, supplying armour steel and abrasion-resistant steel. In Tarnowskie Góry it processes plates and welds components of military vehicle hulls.",
+    "products": [
+      "Miilux Protection armour plates",
+      "Components made of armour plate",
+      "Welded structures for combat vehicle hulls"
+    ]
+  },
+  "milisystem": {
+    "description": "A NewConnect-listed company producing laser and virtual shooting trainers for the civilian and military markets. Its offering includes virtual shooting ranges linked to the Polish Ministry of National Defence competition “Shooting Range in the County”.",
+    "products": [
+      "WISŁA SP shooting trainer",
+      "WISŁA SN shooting trainer",
+      "VR shooting trainers"
+    ]
+  },
+  "mindmade": {
+    "description": "A WB Group company designing wireless special communications and M2M systems as well as perimeter protection. Its AMSTA system uses a network of seismic and imaging sensors to protect borders and critical infrastructure.",
+    "products": [
+      "AMSTA – network of seismic and imaging sensors",
+      "PIK-MC – dispatch and crisis management system",
+      "WINES – passive mobile network protection system"
+    ]
+  },
+  "miranda": {
+    "description": "A Lubawa group company producing technical fabrics and multispectral camouflage nets. With the Military Institute of Engineer Technology it developed the Berberys 3.0 camouflage cover.",
+    "products": [
+      "Berberys 3.0 camouflage cover",
+      "Mobile camouflage",
+      "Thermal shields",
+      "Camouflage capes"
+    ]
+  },
+  "molfar-defence-technologies": {
+    "description": "A Polish-Ukrainian startup developing tactical radars for detecting and tracking small, low-flying drones. In 2026 it raised funding from the Swedish fund Front Ventures.",
+    "products": [
+      "tactical radar for detecting micro-drones"
+    ]
+  },
+  "new-era-materials": {
+    "description": "A manufacturer of prepregs and composite panels and a provider of 3D printing under the Fibometry brand. It holds a licence from the Ministry of the Interior and Administration to manufacture and trade in military products, and presented its defence offering at MSPO 2026.",
+    "products": [
+      "NEMpreg prepregs",
+      "NEMplate panels",
+      "NEMsandwich sandwich panels",
+      "Fibometry 3D printing"
+    ]
+  },
+  "nfm-poland": {
+    "description": "The Polish company of the Norwegian NFM group, with a production plant and research facilities in Lębork. It makes vests, helmets and ballistic inserts as well as technical clothing for the military and police.",
+    "products": [
+      "THOR modular vests",
+      "HJELM helmets",
+      "SKJOLD ballistic inserts"
+    ]
+  },
+  "niewiadow-pgm": {
+    "description": "A private defence group with plants in Niewiadów, listed on the Main Market of the Warsaw Stock Exchange since 21 April 2026. In December 2026 it opened a 155 mm ammunition filling line.",
+    "products": [
+      "155 mm artillery ammunition",
+      "40 mm grenade launcher ammunition",
+      "RPG-76 Komar anti-tank grenade launcher",
+      "Hand grenades"
+    ]
+  },
+  "nitro-chem": {
+    "description": "A PGZ Group manufacturer of high explosives; the origins of the plant and of TNT production date back to 1948. It supplies TNT for, among other things, artillery ammunition production in the USA.",
+    "products": [
+      "TNT",
+      "Hexogen (RDX)",
+      "Octogen (HMX)",
+      "Ammunition filling"
+    ]
+  },
+  "nitroerg": {
+    "description": "A KGHM Group manufacturer of explosives and initiation systems, mainly for mining. It signed an agreement with PGZ companies on developing domestic capabilities in explosives.",
+    "products": [
+      "Emulsion explosives",
+      "Dynamites",
+      "Electric, non-electric and electronic detonators",
+      "Detonating cords"
+    ]
+  },
+  "obr-centrum-techniki-morskiej-ctm": {
+    "description": "A PGZ Group research and development centre designing naval command and communication systems and underwater systems. It supplied the combat system for the Kormoran II-type mine countermeasure vessels.",
+    "products": [
+      "SCOT naval combat system",
+      "SHL-101/TM sonar station",
+      "Toczek mine disposal charges",
+      "MLM influence minesweeping system",
+      "portable magnetic barrier"
+    ]
+  },
+  "obrum": {
+    "description": "A research and development centre belonging to PGZ, designing military bridges, special vehicles and training systems. Among other things, it developed simulators for tank drivers and crews of the Rosomak wheeled armoured personnel carrier.",
+    "products": [
+      "SK-1 Pluton simulator",
+      "Leopard 2A4 tank driver simulator",
+      "OBRTrain",
+      "MS-20 Daglezja support bridge"
+    ]
+  },
+  "omni3d": {
+    "description": "A manufacturer of industrial 3D printers for the defence, aviation, rail and automotive sectors. At MSPO 2026 it showed the TFU20 containerised unit and printed parts for the BWP-1.",
+    "products": [
+      "Omni PRO 3D printers",
+      "Omni TECH 3D printers",
+      "TFU20 mobile manufacturing unit",
+      "Engineering filaments"
+    ]
+  },
+  "orbotix-industries": {
+    "description": "A company headquartered in Warsaw with operations in Romania and Spain, developing autonomous drones and AI software for defence. In 2025 it raised EUR 6.5 million.",
+    "products": [
+      "Wasper-1 drone swarm platform",
+      "ATA autonomous target detection system"
+    ]
+  },
+  "paramedyk": {
+    "description": "A supplier of rescue equipment which in 2026, with the US company TacMed Solutions, launched assembly and testing of SOF Tourniquet tactical tourniquets in Poland. It holds AQAP 2110 certification and an NCAGE code.",
+    "products": [
+      "SOF Tourniquet Gen 5",
+      "Tactical medicine equipment"
+    ]
+  },
+  "pco": {
+    "description": "A PGZ company producing optoelectronic observation and sighting devices using night vision, thermal imaging and laser technology for the military and uniformed services.",
+    "products": [
+      "Night vision goggles and monoculars",
+      "Thermal sights",
+      "Thermal imaging cameras",
+      "Laser devices"
+    ]
+  },
+  "pelixar": {
+    "description": "A manufacturer of specialised multirotor drones with electric and hybrid propulsion. The offering covers inspections and environmental monitoring as well as battlefield logistics and reconnaissance.",
+    "products": [
+      "MULE transport drones with a payload capacity from 1.5 to 130 kg",
+      "mini-drone swarm system"
+    ]
+  },
+  "perf-drone-systems": {
+    "description": "A startup producing jamming-resistant radio communication modules for drones in Poland. It belongs to the NATO DIANA 2026 cohort.",
+    "products": [
+      "DataLink – control and telemetry link",
+      "EthLink – Ethernet bridge",
+      "FPVLink – video link"
+    ]
+  },
+  "pgz-stocznia-wojenna": {
+    "description": "A PGZ Group shipyard continuing the traditions of the naval shipyard dating from 1922. It builds the frigates of the Miecznik programme and the Ratownik rescue ship, and repairs and modernises vessels.",
+    "products": [
+      "Miecznik frigates",
+      "Ratownik rescue ship",
+      "ship repairs and modernisation"
+    ]
+  },
+  "phoenix-systems": {
+    "description": "An Atende group company and the developer of the Phoenix-RTOS real-time system running on over 1.7 million devices, mainly electricity and gas meters. Its drone autopilot was tested by the Polish Armed Forces.",
+    "products": [
+      "Phoenix-RTOS – real-time operating system",
+      "Phoenix-PILOT – drone autopilot",
+      "Phoenix-SAT – software-defined satellite"
+    ]
+  },
+  "piap-space": {
+    "description": "A space robotics company belonging to ARP and Łukasiewicz – PIAP. It leads the consortium building the RAVEN servicing spacecraft, a project in which the Polish Ministry of National Defence participates; the demonstration mission is planned for 2029.",
+    "products": [
+      "TITAN robotic arm",
+      "LAR Gripper",
+      "RAVEN servicing spacecraft",
+      "Force and torque sensors",
+      "MGSE equipment for satellite integration"
+    ]
+  },
+  "pit-radwar": {
+    "description": "A PGZ company designing and manufacturing radars, identification friend or foe systems, command systems and air-defence sets. In January 2026 it took over Military Communications Works No. 2 in Czernica.",
+    "products": [
+      "Soła and Bystra radars",
+      "TRS-15 radar",
+      "Liwiec artillery radar",
+      "Poprad air-defence set"
+    ]
+  },
+  "polish-innovation-labs-pfa": {
+    "description": "A manufacturer of PFA-brand small-calibre ammunition, supplied to the civilian market and public services. In December 2026 Novavis Group signed a term sheet concerning the company.",
+    "products": [
+      "PFA small-calibre ammunition",
+      "Reduced-ricochet ammunition (in development)"
+    ]
+  },
+  "powair-dudek-paragliders": {
+    "description": "A manufacturer of paragliders, parachutes and airbags for drones. It declares cooperation with the Air Force Institute of Technology and WZL No. 2 in Bydgoszcz.",
+    "products": [
+      "paragliders",
+      "rescue and cargo parachutes",
+      "drone parachutes",
+      "drone airbags"
+    ]
+  },
+  "pratt-whitney-kalisz": {
+    "description": "An RTX plant manufacturing precision aircraft engine components for civil and military users. It specialises in gears and gearboxes.",
+    "products": [
+      "turboprop engine components",
+      "military engine components",
+      "gears and gearboxes for GTF engines"
+    ]
+  },
+  "pratt-whitney-rzeszow": {
+    "description": "An RTX aircraft engine plant, formerly WSK “PZL-Rzeszów”. It manufactures components for civil and military engines, including the F100 and F135; F100 engines for Polish F-16s were assembled here.",
+    "products": [
+      "F100 engine components",
+      "F135 engine components",
+      "auxiliary power units (APU)",
+      "engine maintenance and overhaul"
+    ]
+  },
+  "prexer": {
+    "description": "A manufacturer of day, night vision and thermal sights for guns and air-defence sets, and of periscopes for combat vehicles. In 2026 it announced the DJ-25 drone jamming system.",
+    "products": [
+      "CKE-1T thermal sight",
+      "CKE-1N night sight",
+      "Vehicle periscopes",
+      "DJ-25 drone jamming system"
+    ]
+  },
+  "prodevice": {
+    "description": "A manufacturer of equipment for the permanent destruction of data and storage media, including those containing classified information. It holds an NCAGE code allowing it to supply the Polish Armed Forces and the armies of NATO states.",
+    "products": [
+      "ProDevice ASM120 and ASM240 degaussers",
+      "Data storage media shredders",
+      "Deflashers",
+      "Cabinets and cases for data storage media"
+    ]
+  },
+  "proget": {
+    "description": "Developer of an MDM/UEM system for managing and securing mobile devices. In 2023, together with Samsung, it presented solutions supporting the TAK situational awareness system for the Territorial Defence Forces and uniformed services.",
+    "products": [
+      "Proget MDM/UEM"
+    ]
+  },
+  "protektor": {
+    "description": "Manufacturer of protective, work and military footwear listed on the Warsaw Stock Exchange. It supplies footwear to uniformed services, including the military and police.",
+    "products": [
+      "GROM tactical boots",
+      "GROM Light",
+      "CROSS",
+      "Protective footwear"
+    ]
+  },
+  "pzl-defence": {
+    "description": "A company established in July 2025 on the initiative of the Unimot Group and PZL Sędziszów to develop and produce unmanned aerial vehicles and counter-drone systems. It cooperates with the Military Institute of Armament Technology (WITU).",
+    "products": [
+      "unmanned aerial vehicles",
+      "counter-drone systems",
+      "modular protective shelters"
+    ]
+  },
+  "pzl-mielec": {
+    "description": "Manufacturer of S-70i Black Hawk helicopters and M28 aircraft, a Lockheed Martin company. It has supplied helicopters to the Polish Armed Forces and the Police, and 48 S-70i aircraft to the Philippines.",
+    "products": [
+      "S-70i Black Hawk helicopter",
+      "M28 / M28B Bryza aircraft",
+      "S-70 FIREHAWK firefighting helicopter",
+      "aerostructures"
+    ]
+  },
+  "pzl-sedziszow": {
+    "description": "Manufacturer of air, oil, fuel and hydraulic filters with its own research centre and a military licence. According to the company, its filters are used in, among others, Rosomak armoured personnel carriers.",
+    "products": [
+      "Air, oil and fuel filters",
+      "Hydraulic filters",
+      "Filter ventilation"
+    ]
+  },
+  "radiotechnika-marketing": {
+    "description": "Manufacturer of power supply and control systems, cable harnesses and fibre-optic connectors for the military and industry. The company's solutions are used in military land vehicles.",
+    "products": [
+      "Vehicle power supply and control systems",
+      "Cable harnesses",
+      "Fibre-optic connectors and lines",
+      "APU auxiliary power units"
+    ]
+  },
+  "radmor": {
+    "description": "Manufacturer of radios and communications equipment for the military, including software-defined radios (SDR). Part of WB Group since 2011; it participates in the European ESSOR programme.",
+    "products": [
+      "COMP@N handheld radio",
+      "F@STNET radio",
+      "R35010 personal radio",
+      "Radmor 3501 radiotelephone"
+    ]
+  },
+  "reakto": {
+    "description": "Kraków-based operator and developer of drone systems for security and inspection. A group company, REAKTO Drone Services P.S.A., is to deliver 200 Mały Łowik counter-drone sets with K-Crusher drones to the military in 2027.",
+    "products": [
+      "Mały Łowik counter-drone system",
+      "K-Crusher interceptor drone",
+      "drones for facility security"
+    ]
+  },
+  "rekord-hale-namiotowe": {
+    "description": "Manufacturer of tent halls, hangars and military tents, the main entity of the Rekord Group. It builds military camps for NATO forces and is developing multispectral camouflage with Ametrine.",
+    "products": [
+      "RFS hangars",
+      "NSR military tents",
+      "MNT technical tent",
+      "Multispectral camouflage (with Ametrine)"
+    ]
+  },
+  "remontowa-shipbuilding": {
+    "description": "Shipyard of the Remontowa Holding group building civilian vessels and warships. It built the Kormoran II minehunters for the Polish Navy and is building the Delfin reconnaissance ships in cooperation with Saab.",
+    "products": [
+      "Kormoran II minehunters",
+      "Delfin signals intelligence ships",
+      "hydrographic ships",
+      "tugboats"
+    ]
+  },
+  "resquant": {
+    "description": "Startup developing hardware post-quantum cryptography for integrated circuits and FPGAs. In December 2024 it was selected for the NATO DIANA accelerator.",
+    "products": [
+      "Post-quantum cryptography IP block",
+      "FPGA with PQC algorithms",
+      "SoC with PQC (in R&D)"
+    ]
+  },
+  "revobeam": {
+    "description": "Manufacturer of electronically reconfigurable antennas for IoT systems and unmanned platforms. It supplies antennas for IoT perimeter protection systems; participant in both phases of the NATO DIANA accelerator.",
+    "products": [
+      "Anti-jamming antennas",
+      "Switched-beam antennas",
+      "IoT solutions",
+      "Radio emission source localization"
+    ]
+  },
+  "rosomak": {
+    "description": "A PGZ Group company, established in 1952 as Wojskowe Zakłady Mechaniczne. It manufactures and services wheeled combat vehicles.",
+    "products": [
+      "Rosomak wheeled armoured personnel carrier",
+      "Overhaul and servicing of combat vehicles"
+    ]
+  },
+  "s4ga": {
+    "description": "Manufacturer of wireless, solar and portable airfield lighting with remote control and monitoring. It lists the armed forces of Germany, the Netherlands, the USA and Argentina among its military customers.",
+    "products": [
+      "Solar airfield lighting",
+      "Mobile airfield lighting trailers",
+      "ALCMS – lighting control and monitoring",
+      "PAPI LED precision approach path indicators"
+    ]
+  },
+  "satim": {
+    "description": "Developer of AI software for object recognition in SAR radar imagery. In 2026 it signed a contract with the military worth approx. PLN 15 million for the needs of MikroSAR; it is also a supplier to Rheinmetall in the SPOCK-1 programme for the Bundeswehr.",
+    "products": [
+      "OREC",
+      "OREC Intelligence",
+      "OREC Evolve",
+      "Radar data simulator"
+    ]
+  },
+  "satrev": {
+    "description": "Manufacturer and operator of nanosatellites, formerly SatRevolution, in the JRH ASI portfolio. It is building the Arrowhead I satellite for Silver Arrow I, the first in-orbit demonstration mission supported by NATO DIANA.",
+    "products": [
+      "Observation nanosatellites",
+      "Arrowhead I satellite",
+      "Satellite operations",
+      "Earth observation data"
+    ]
+  },
+  "scanway": {
+    "description": "Manufacturer of satellite telescopes and vision systems for space. It supplied telescopes for the PIAST-S1 and PIAST-S2 military nanosatellites, built under the Szafir defence programme.",
+    "products": [
+      "Scanway Optical Payload (SOP) telescopes",
+      "Scanway Camera System (SCS)",
+      "Telescopes for tracking objects in orbit"
+    ]
+  },
+  "seqred": {
+    "description": "IT and OT cybersecurity company conducting penetration tests and audits. For the defence sector it delivers CMMC and RMF compliance projects, including for a contractor of a US Army military base in Europe.",
+    "products": [
+      "IT/OT penetration testing",
+      "CMMC, NIST SP 800-171 and RMF compliance",
+      "OT network monitoring"
+    ]
+  },
+  "si-robotics": {
+    "description": "Startup developing robots for industrial and military tasks. The Joule tracked robot with arms is intended to support resupply, servicing of other unmanned systems and casualty evacuation.",
+    "products": [
+      "Joule robot",
+      "Humanoid robots (in development)"
+    ]
+  },
+  "siltec": {
+    "description": "Supplier of TEMPEST equipment, power supply systems and solutions for uniformed services. As consortium leader with Exensor, it delivered Reconnaissance Sensor Systems (SSR) to the Polish Armed Forces.",
+    "products": [
+      "Reconnaissance Sensor Systems (SSR)",
+      "TEMPEST computers and terminals",
+      "Mobile server room",
+      "Dedicated power supply systems"
+    ]
+  },
+  "spaceforest": {
+    "description": "Manufacturer of the PERUN suborbital rocket as well as microwave electronics and radars. It developed the radar used in the Gladius system and is building the BiRaKos radar subsystem for observing objects in low Earth orbit.",
+    "products": [
+      "PERUN suborbital rocket",
+      "Radar for the Gladius system",
+      "BiRaKos radar subsystem",
+      "RASEL tracking and communication system",
+      "X-band generators and amplifiers"
+    ]
+  },
+  "spyrosoft": {
+    "description": "Software developer listed on the Warsaw Stock Exchange, with a dedicated offering for defence, security and aviation. It holds a licence from the Ministry of the Interior and Administration and is a member of the Polish Chamber of National Defence Manufacturers.",
+    "products": [
+      "Embedded and critical software",
+      "Geospatial solutions",
+      "AI and machine learning for devices",
+      "Product cybersecurity"
+    ]
+  },
+  "sr-robotics": {
+    "description": "Manufacturer of autonomous and remotely operated underwater vehicles for civilian and military applications, including mine and unexploded ordnance detection. In 2025 the Vinci fund invested more than PLN 36 million in the company.",
+    "products": [
+      "Belona autonomous underwater vehicle",
+      "Octopus remotely operated vehicle",
+      "CRAB seabed robot",
+      "hydroacoustic navigation and communication system"
+    ]
+  },
+  "stekop": {
+    "description": "Personal and property security company and manufacturer of security devices and unmanned platforms. It offers the HF500R buried perimeter protection sensor for military bases, airports and borders.",
+    "products": [
+      "HF500R – buried perimeter protection sensor",
+      "Wireless input/output controller system",
+      "TAERO – optionally manned vehicle"
+    ]
+  },
+  "stocznia-remontowa-nauta": {
+    "description": "Ship repair yard, part of the PGZ Group since 2014 according to Defence24, carrying out repairs and conversions of civilian vessels and warships. In May 2026 it signed a contract for the stern block of the Burza frigate under the Miecznik programme.",
+    "products": [
+      "ship and warship repairs",
+      "vessel conversions",
+      "stern block of the Burza frigate"
+    ]
+  },
+  "stocznia-szczecinska-wulkan": {
+    "description": "Shipyard owned by the Fundusz Rozwoju Spółek (Company Development Fund), building large-size structures and vessels. In May 2026 it signed a contract for the bow block of the Ratownik ship for the Polish Navy.",
+    "products": [
+      "bow block of the Ratownik ship",
+      "floating dock",
+      "large-size steel structures"
+    ]
+  },
+  "stohid-technology": {
+    "description": "A NewConnect-listed company (YetiForce until October 2025) developing unmanned ground vehicles with a Ukrainian partner. The Wilk platform was tested in exercises with soldiers of the 10th Opole Logistics Brigade.",
+    "products": [
+      "Wilk unmanned ground vehicle",
+      "Wataha system",
+      "Ryś wheeled platform"
+    ]
+  },
+  "sybilla-technologies": {
+    "description": "Provider of data and software for tracking satellites and space debris, with a network of approx. 50 optical sensors. It participated in the European defence projects SPRING (EDF) as well as SAURON and INTEGRAL (EDIDP).",
+    "products": [
+      "ABOT",
+      "WebPlan",
+      "Astrometry24.NET / LightStream",
+      "SST optical sensor network"
+    ]
+  },
+  "szczesniak-pojazdy-specjalne": {
+    "description": "Family-owned manufacturer of fire-fighting and special-purpose vehicles for fire services, the military, the Border Guard and the Police. At MSPO 2026 it signed a memorandum of cooperation with Sisu Auto.",
+    "products": [
+      "Rescue and fire-fighting vehicles",
+      "Heavy wheeled recovery and technical rescue vehicles",
+      "CBRNE reconnaissance vehicles",
+      "Water cannons for the Police"
+    ]
+  },
+  "telbud": {
+    "description": "Designer and contractor of facility security and perimeter protection systems. According to the company, its ARGUS platform integrates systems protecting about 400 km of the national border.",
+    "products": [
+      "ARGUS PSIM – security management platform",
+      "ARGUS 3D",
+      "ARGUS Control",
+      "Electronic barriers and perimeter protection"
+    ]
+  },
+  "teldat": {
+    "description": "Manufacturer of military ICT and command support systems. Together with the Military University of Technology (WAT) and NASK, it co-developed the Polish quantum key distribution system, presented in 2025.",
+    "products": [
+      "JAŚMIN system",
+      "Routers, servers and firewalls for the military",
+      "SMUKKO optical quantum cryptography system (co-developer)"
+    ]
+  },
+  "terra-hexen-terra-robotics": {
+    "description": "Manufacturer of tracked unmanned platforms for reconnaissance, logistics and evacuation, and a consultant on counter-drone protection. The company's vehicles are used in Ukraine.",
+    "products": [
+      "Tracked UGV platforms",
+      "X Carius audit software",
+      "Drone Note app"
+    ]
+  },
+  "thorium-space": {
+    "description": "Developer of satellite communication systems for commercial, government and defence applications; its R&D work has been supported by, among others, the Polish Ministry of National Defence and ESA. Listed on NewConnect since August 2026.",
+    "products": [
+      "Hydra satellite terminal",
+      "Flat panel phased array antennas",
+      "Beamforming integrated circuits",
+      "Communication payloads for satellites"
+    ]
+  },
+  "transbit": {
+    "description": "Manufacturer of military communications equipment: radio relay links, tactical routers and encryption terminals. Together with Krypton Polska, it developed cryptographic devices for the Cyberspace Defence Forces.",
+    "products": [
+      "R-450C broadband radio",
+      "R-460AM-2 digital radio",
+      "STORCZYK 2010 communications system",
+      "PTS-T-01 encryption terminals",
+      "RP-210 router"
+    ]
+  },
+  "transition-technologies-psc": {
+    "description": "Company implementing PLM and industrial IoT solutions. For a Polish combat vehicle manufacturer it developed a prototype HUMS system with sensors and remote vehicle diagnostics.",
+    "products": [
+      "HUMS system for military vehicles",
+      "Industrial IoT solutions",
+      "Digital twin",
+      "PLM implementations"
+    ]
+  },
+  "ttms": {
+    "description": "IT company of the Transition Technologies group, offering services in C2 and C4ISR systems. It is delivering a terminology system for the NATO Standardization Office and supports the NATO Innovation Hub.",
+    "products": [
+      "C4ISR systems engineering services",
+      "NATO terminology management system",
+      "Software for the defence and space sector"
+    ]
+  },
+  "umo": {
+    "description": "Defence sector company developing FPV strike drones and unmanned ground platforms. It supplies FPV drones to the Polish Armed Forces, including the fibre-optic-controlled UMO-15.",
+    "products": [
+      "UMO-15 fibre-optic FPV drone",
+      "Hydra drone control system",
+      "Karaluch ground platform"
+    ]
+  },
+  "unifeq-europe": {
+    "description": "Manufacturer of military uniforms and equipment with a plant in Kętrzyn. Its products are used by the armies of, among others, the United Kingdom, France and Sweden, and by the Polish Special Forces.",
+    "products": [
+      "ECS Dragon uniform system",
+      "Reforger line",
+      "Individual soldier equipment"
+    ]
+  },
+  "vector-synergy": {
+    "description": "Provider of IT and cybersecurity specialists and services for international organizations. Since 2012 it has been carrying out contracts for NATO's NCIA agency.",
+    "products": [
+      "Cyber defence services",
+      "IT consultants with security clearances",
+      "Secure software development"
+    ]
+  },
+  "vega-defence": {
+    "description": "Manufacturer of combustible nitrocellulose containers for propellant charges for mortar and artillery ammunition. The company was founded by a scientist associated with the Military University of Technology.",
+    "products": [
+      "Combustible containers for 60–120 mm mortar ammunition",
+      "Propellant charge containers for artillery ammunition"
+    ]
+  },
+  "viadrone": {
+    "description": "Designer and manufacturer of drone electronics that replaces components from China. In the government database of the defence industry it also offers FPV drones and drone-based counter-unmanned aircraft systems.",
+    "products": [
+      "flight controllers",
+      "ESC electronic speed controllers",
+      "GNSS modules",
+      "FPV drones",
+      "drone-based C-UAS systems"
+    ]
+  },
+  "vigo-photonics": {
+    "description": "Manufacturer of mid- and long-wave infrared detectors and modules as well as epitaxial structures. It holds contracts for detectors for Polish Armed Forces vehicles and for cooled infrared focal plane arrays for PCO.",
+    "products": [
+      "Infrared detectors",
+      "Detection modules",
+      "Cooled T2SL infrared focal plane arrays",
+      "III-V epitaxial wafers"
+    ]
+  },
+  "vrtechnology": {
+    "description": "Developer of VR and AR software and multimedia shooting ranges. Its Multimedia Shooting Trainer is used by the military and uniformed services.",
+    "products": [
+      "Multimedia Shooting Trainer (MTS)",
+      "MTS α",
+      "Combat laser shooting ranges",
+      "Interactive Border Guard Training Centre"
+    ]
+  },
+  "wamtechnik": {
+    "description": "Battery distributor and manufacturer of rechargeable battery packs for industry, with AQAP certification. Among the applications it lists military equipment and radio communications; according to 2011 publications, its packs were supplied to the military, police and border guard.",
+    "products": [
+      "Custom battery packs",
+      "Packs for radios and night vision devices",
+      "Lithium-ion modules"
+    ]
+  },
+  "wb-electronics-grupa-wb": {
+    "description": "The main company of WB Group, a manufacturer of unmanned systems, loitering munitions, and command and communication systems for the military. In 2026 the group tested the StormRider 550 surface craft, developed by its company Radmor, in the Gulf of Gdańsk.",
+    "products": [
+      "Warmate loitering munition",
+      "FlyEye reconnaissance UAV",
+      "Gladius strike system",
+      "StormRider 550 unmanned surface vessel"
+    ]
+  },
+  "wb-space": {
+    "description": "WB Group's space company, whose joining the group was announced in November 2026. It develops satellite communications, post-quantum cryptography and satellite software for civilian and defence applications.",
+    "products": [
+      "Satellite communication systems",
+      "Post-quantum cryptography (PQC ASTrAL project)",
+      "Satellite software",
+      "Optical communications"
+    ]
+  },
+  "wcbkt": {
+    "description": "A PGZ company designing and manufacturing aircraft ground support equipment for military and civilian airfields. It originates from an experimental facility of the Military University of Technology (WAT) established in 1968.",
+    "products": [
+      "LUZES airfield power units",
+      "oxygen, nitrogen and air dispensers",
+      "airfield hydraulic power units",
+      "BESKID training simulators"
+    ]
+  },
+  "wielton-defence": {
+    "description": "Subsidiary of the semi-trailer manufacturer Wielton, established in 2024 to serve the defence sector. It cooperates with Jelcz on components and vehicle assembly, and for OBRUM it makes frames of MPT20 semi-trailers for MS-20 Daglezja bridges.",
+    "products": [
+      "LB-6 and LB-7 low-loader semi-trailers",
+      "Assembly and manufacturing services for Jelcz",
+      "MPT20 semi-trailer frames"
+    ]
+  },
+  "wiran": {
+    "description": "Electronics and radio systems design house for the IoT, space, maritime and rail sectors. Its defence offering includes an orientation support system for the Rosomak wheeled armoured personnel carrier.",
+    "products": [
+      "Orientation support system for the Rosomak wheeled armoured personnel carrier",
+      "SEZO – IoT telemetry and monitoring",
+      "Antennas and radio components for satellites"
+    ]
+  },
+  "wojskowe-zaklady-elektroniczne": {
+    "description": "A PGZ company engaged in the overhaul and modernization of radar, reconnaissance, electronic warfare and air defence equipment. It also fulfils orders related to the Patriot system.",
+    "products": [
+      "Modernization of air defence equipment",
+      "Reconnaissance and electronic warfare systems",
+      "Inertial navigation"
+    ]
+  },
+  "wojskowe-zaklady-lotnicze-nr-2": {
+    "description": "A PGZ company servicing military aviation and, since 2016, the group's technical leader in unmanned projects. It offers reconnaissance systems and loitering munitions under licence from the Military Institute of Armament Technology (WITU).",
+    "products": [
+      "Orlik tactical UAV",
+      "Wizjer mini UAV",
+      "DragonFly loitering munition",
+      "servicing of unmanned systems"
+    ]
+  },
+  "wojskowe-zaklady-motoryzacyjne": {
+    "description": "A PGZ Group company engaged in the overhaul and modernization of military vehicles, developing a competence centre for Abrams tanks. It is planned to be merged with H. Cegielski-Poznań.",
+    "products": [
+      "Maintenance and servicing of Abrams tanks",
+      "Overhaul and modernization of military equipment",
+      "Spare parts production"
+    ]
+  },
+  "works-11": {
+    "description": "Supplier of armament and munitions for the military and uniformed services, registered with NSPA. It has a plant in the Niewiadów estate in the Ujazd commune.",
+    "products": [
+      "Supplies of armament and munitions",
+      "RPG-75 grenade launcher (offering)",
+      "Polymer and anti-ricochet ammunition",
+      "Specialist training"
+    ]
+  },
+  "wsk-pzl-kalisz": {
+    "description": "Manufacturer of ASz-62IR piston aircraft engines and engine components, part of the PGZ Group. In 2026 PGZ recapitalized the plant with PLN 28 million; participation in the production of engines for Jelcz vehicles is planned.",
+    "products": [
+      "ASz-62IR aircraft engines",
+      "ASz-62IR engine overhauls",
+      "turbine engine components",
+      "diesel engine parts"
+    ]
+  },
+  "wzl-1": {
+    "description": "A PGZ company engaged in the overhaul and maintenance of military helicopters, with a branch in Dęblin. In 2026 it signed agreements concerning support for AH-64E Apache helicopters and maintenance of T700 engines.",
+    "products": [
+      "helicopter overhauls",
+      "helicopter maintenance",
+      "T700/CT7 engine maintenance",
+      "AH-64E Apache in-service support"
+    ]
+  },
+  "wzl-nr-1": {
+    "description": "Manufacturer and servicer of communications equipment for the Polish Armed Forces. It builds mobile communication nodes, satellite terminals and field cryptographic offices.",
+    "products": [
+      "AŁC-T equipment shelter",
+      "Field cryptographic office",
+      "PPTS-1.8 satellite terminal",
+      "Mobile command post modules",
+      "TRR-8 router"
+    ]
+  },
+  "xtpl": {
+    "description": "Manufacturer of equipment and materials for ultra-precise printing of electronics. In 2026 it sold ODRA systems to customers from the USA and Germany serving, among others, the defence sector.",
+    "products": [
+      "ODRA system",
+      "Delta Printing System",
+      "Conductive nanoinks"
+    ]
+  },
+  "xy-sensing": {
+    "description": "A spin-off of the Warsaw University of Technology developing radars and electronic warfare devices. In September 2026 it concluded a framework agreement with the Armament Agency for PCL passive radars.",
+    "products": [
+      "PCL passive radar",
+      "XY-SAR miniature radar",
+      "XY-DemoRad radar",
+      "XY-ActiveEcho system"
+    ]
+  },
+  "zaklady-mechaniczne-tarnow": {
+    "description": "A PGZ Group company originating from railway workshops of 1917. It manufactures small arms and vehicle- and aircraft-mounted armament, fire support weapons and air defence systems.",
+    "products": [
+      "UKM machine guns",
+      "Anti-aircraft missile and gun systems",
+      "Vehicle and aircraft-mounted armament",
+      "Perun unmanned ground vehicle (in a consortium)"
+    ]
+  },
+  "zps-gamrat": {
+    "description": "A PGZ Group company producing solid rocket propellants, artillery and mortar powders, and pyrotechnic products. The plant in Jasło has been operating since 1951.",
+    "products": [
+      "Solid rocket propellants",
+      "Nitroglycerine powders",
+      "Pyrotechnic products",
+      "Ballistic testing of rocket motors"
+    ]
+  }
+}

@@ -26,7 +26,8 @@ button { cursor: pointer; }
 a { color: var(--dual); overflow-wrap: anywhere; }
 
 #panel { overflow-y: auto; height: 100dvh; background: #fff; }
-header { background: var(--spruce); color: #fff; padding: 28px 20px 24px; }
+header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; background: var(--spruce); color: #fff; padding: 28px 20px 24px; }
+#lang { flex: none; display: grid; place-items: center; min-height: 44px; margin: -8px -8px 0 0; padding: 0 8px; color: #fff; text-underline-offset: 3px; }
 h1 { margin: 0; font-size: 32px; font-weight: 700; font-stretch: 85%; line-height: 1.05; text-wrap: balance; }
 
 .controls { display: grid; gap: 14px; padding: 18px 20px; }

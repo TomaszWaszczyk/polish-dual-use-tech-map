@@ -1,5 +1,7 @@
 import { fold, haystack, matchesProfile, quoteCsv } from './filter';
 import type { Filters } from './filter';
+import { cityNames } from './i18n';
+import type { Lang } from './i18n';
 import type { Company, CompanyType } from './types';
 
 export interface Place { city: string; voivodeship: string; lat: number; lng: number }
@@ -56,7 +58,7 @@ export function filterOffers(offers: Offer[], companies: Map<string, Company>, f
     const places = placesOf(o, c).filter(inVoivodeship(f));
     if (!places.length) return false;
     if (!words.length) return true;
-    const text = `${fold(`${o.title} ${o.remote ? 'zdalnie' : ''} ${places.map((p) => p.city).join(' ')}`)} ${haystack(c)}`;
+    const text = `${fold(`${o.title} ${o.remote ? 'zdalnie remote' : ''} ${places.map((p) => cityNames(p.city)).join(' ')}`)} ${haystack(c)}`;
     return words.every((w) => text.includes(w));
   });
 }
@@ -80,9 +82,15 @@ export function jobPoints(offers: Offer[], companies: Map<string, Company>, f: F
   return [...out.values()];
 }
 
-export function offersToCsv(offers: Offer[], companies: Map<string, Company>): string {
+const CSV_HEAD = {
+  pl: ['firma', 'stanowisko', 'miejsca', 'zdalnie', 'opublikowano', 'wygasa', 'link'],
+  en: ['company', 'title', 'locations', 'remote', 'posted', 'expires', 'link'],
+};
+
+export function offersToCsv(offers: Offer[], companies: Map<string, Company>, lang: Lang): string {
+  const [yes, no] = lang === 'en' ? ['yes', 'no'] : ['tak', 'nie'];
   const rows = offers.map((o) => [companies.get(o.companyId)?.name, o.title, o.places.map((p) => p.city),
-    o.remote ? 'tak' : 'nie', o.postedAt, o.expiresAt, o.url]);
-  return [['firma', 'stanowisko', 'miejsca', 'zdalnie', 'opublikowano', 'wygasa', 'link'], ...rows]
+    o.remote ? yes : no, o.postedAt, o.expiresAt, o.url]);
+  return [CSV_HEAD[lang], ...rows]
     .map((r) => r.map(quoteCsv).join(',')).join('\r\n');
 }
