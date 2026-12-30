@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapa polskich firm defense tech i dual use</title>
+  <meta name="description" content="Interaktywna mapa polskich firm defense tech i dual use: sektory, produkty, siedziby i źródła.">
+  <meta name="theme-color" content="#12332b">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+</head>
+<body>
+  <main id="panel">
+    <header>
+      <h1>Polskie firmy defense tech i dual use</h1>
+    </header>
+    <section id="browse">
+      <div class="controls">
+        <label class="field">Szukaj
+          <input id="search" type="search" placeholder="Nazwa, miasto, produkt" autocomplete="off">
+        </label>
+        <div id="types" role="group" aria-label="Rodzaj firmy"></div>
+        <div id="sectors" role="group" aria-label="Sektor"></div>
+        <div class="selects">
+          <label class="field">Województwo
+            <select id="woj"><option value="">Cała Polska</option></select>
+          </label>
+          <label class="field">Własność
+            <select id="owner"><option value="">Dowolna</option></select>
+          </label>
+        </div>
+      </div>
+      <div class="bar">
+        <strong id="count" aria-live="polite"></strong>
+        <button id="clear" type="button">Wyczyść filtry</button>
+        <button id="csv" type="button">Pobierz CSV</button>
+      </div>
+      <ul id="list"></ul>
+      <p class="about">Defense tech: główna działalność dla wojska i służb. Dual use: technologia cywilna z udokumentowanym zastosowaniem wojskowym. Dane z publicznych źródeł, stan na grudzień 2026. Lista nie jest kompletna.</p>
+    </section>
+    <article id="detail" hidden></article>
+  </main>
+  <div id="map" role="region" aria-label="Mapa firm"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
