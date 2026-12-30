@@ -1,7 +1,9 @@
 import { expect, it } from 'vitest';
 import raw from '../src/data/companies.json';
+import jobs from '../src/data/jobs.json';
 import woj from '../src/data/voivodeships.json';
 import { OWNERSHIP, SECTORS, TYPES } from '../src/types';
+import type { JobsFile } from '../src/jobs';
 import type { Company } from '../src/types';
 
 const companies = raw as Company[];
@@ -30,4 +32,16 @@ it.each(companies.map((c) => [c.name, c] as const))('%s is a valid entry', (_, c
   const near = [[0, 0], [0.07, 0], [-0.07, 0], [0, 0.045], [0, -0.045]];
   expect(rings.has(c.voivodeship)).toBe(true);
   expect(near.some(([dx, dy]) => inside([c.lng + dx, c.lat + dy], rings.get(c.voivodeship)!))).toBe(true);
+});
+
+it('has job offers that point to known companies and real links', () => {
+  const ids = new Set(companies.map((c) => c.id));
+  for (const o of jobs.offers as JobsFile['offers']) {
+    expect(ids, o.title).toContain(o.companyId);
+    expect(o.title).toBeTruthy();
+    expect(o.url).toMatch(/^https?:\/\/\S+$/);
+    for (const d of [o.postedAt, o.expiresAt]) if (d) expect(d).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    for (const p of o.places) expect(rings.has(p.voivodeship), `${o.companyId}: ${p.city}`).toBe(true);
+  }
+  for (const id of Object.keys(jobs.careers)) expect(ids).toContain(id);
 });

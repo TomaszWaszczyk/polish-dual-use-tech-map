@@ -6,6 +6,7 @@ Interaktywna mapa firm z siedzibą w Polsce, które pracują dla obronności alb
 
 - filtry: defense tech / dual use, 9 sektorów (w tym IoT), województwo, własność
 - wyszukiwanie po nazwie, mieście i produkcie, także bez polskich znaków
+- przełącznik **Firmy / Oferty pracy**: oferty stoją na mapie w mieście pracy i prowadzą do ogłoszenia
 - karta firmy: opis, produkty, siedziba, źródła
 - link do aktualnego widoku (filtry i wybrana firma są w adresie URL)
 - eksport wyników do CSV
@@ -41,6 +42,10 @@ Dane zebrano z publicznych źródeł w grudniu 2026 przy pomocy agentów AI. Ka�
 1. Dopisz wpis do `src/data/companies.json`, bez `lat`, `lng` i `precision`, z co najmniej jednym źródłem.
 2. Uruchom `npm run geocode`. Skrypt uzupełni współrzędne z usługi UUG (GUGiK). Gdy nie znajdzie adresu, wstawi środek miejscowości i `precision: "city"`.
 3. Uruchom `npm test`. Test sprawdza m.in. źródła i to, czy punkt leży we właściwym województwie.
+
+### Oferty pracy
+
+Oferty są w `src/data/jobs.json` i nie odświeżają się same: `collectedAt` to data zebrania. Mapa ukrywa oferty po dacie `expiresAt`. Polecenie `npm run check-jobs` usuwa z pliku oferty wygasłe i takie, których strona już nie istnieje (404/410). Pominięto ogłoszenia opublikowane przed 2026 r. Z jednej firmy jest najwyżej 15 ofert. Pusta lista `places` oznacza, że ogłoszenie nie podaje miasta albo praca jest zdalna, więc oferta stoi przy siedzibie firmy.
 
 ## Źródła map
 

@@ -70,8 +70,17 @@ input, select {
 .about { font-size: 14px; }
 
 /* Kształt i kolor razem: romb = defense tech, koło = dual use. */
-.pin i, .row i, .kind i { flex: none; display: block; width: 14px; height: 14px; background: var(--dual); border-radius: 50%; }
+.pin i, .row i, .kind i, .firm i { flex: none; display: block; width: 14px; height: 14px; background: var(--dual); border-radius: 50%; }
 .defense > i { background: var(--defense); border-radius: 2px; transform: rotate(45deg) scale(.88); }
+
+.offer { padding: 11px 20px; border-bottom: 1px solid var(--line); }
+.offer a { display: block; font-weight: 600; overflow-wrap: break-word; }
+.offer small { display: block; color: var(--muted); font-size: 14px; }
+.firm { display: flex; align-items: center; gap: 9px; min-height: 32px; padding: 0 2px; border: 0; background: none; text-align: left; font-size: 15px; }
+.firm:hover span { text-decoration: underline; }
+.offers { list-style: none; margin: 0; padding: 0; }
+.offers .offer { padding-inline: 0; }
+.stamp { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
 
 #detail { padding: 12px 20px 32px; }
 .back { min-height: 44px; padding: 0; border: 0; background: none; color: var(--dual); }
@@ -85,7 +94,13 @@ dd { margin: 0; overflow-wrap: anywhere; }
 .note { margin: 16px 0 0; padding: 10px 12px; background: #fbf1d3; font-size: 14px; }
 .sources li { padding: 3px 0; }
 
-#map { position: relative; height: 100dvh; background: var(--spruce); }
+#stage { position: relative; height: 100dvh; }
+#map { height: 100%; background: var(--spruce); }
+#modes { position: absolute; z-index: 5; top: 10px; left: 10px; display: flex; padding: 4px; gap: 4px; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgb(18 51 43 / .35); }
+#modes button { min-height: 44px; padding: 0 14px; border: 0; border-radius: 5px; background: none; font-weight: 600; }
+#modes b { margin-left: 4px; font-weight: 500; color: var(--muted); }
+#modes button[aria-pressed='true'] { background: var(--focus); }
+#modes button[aria-pressed='true'] b { color: var(--ink); }
 .map-error { position: absolute; inset: 40% 24px auto; text-align: center; color: #fff; }
 .maplibregl-ctrl-group button { width: 40px; height: 40px; }
 
@@ -102,11 +117,17 @@ dd { margin: 0; overflow-wrap: anywhere; }
 .pin span { position: absolute; left: 28px; top: 3px; padding: 1px 7px; border-radius: 4px; background: #fff; color: var(--ink); font-size: 13px; font-weight: 600; white-space: nowrap; box-shadow: 0 1px 4px rgb(18 51 43 / .3); display: none; pointer-events: none; }
 .pin:hover, .pin:focus-visible, .pin.selected { z-index: 3; }
 .pin:hover span, .pin:focus-visible span, .pin.selected span, .labels .pin span { display: block; }
+/* W widoku ofert znacznik niesie liczbę ofert. */
+.jobs .pin i { display: grid; place-items: center; width: 28px; height: 28px; }
+.jobs .pin b { color: #fff; font-style: normal; font-size: 13px; line-height: 1; }
+.jobs .pin.defense b { transform: rotate(-45deg); }
+.jobs .pin span { left: 34px; }
 .pin.selected i { width: 26px; height: 26px; outline: 3px solid var(--focus); }
 
 @media (max-width: 760px) {
   body { grid-template-columns: minmax(0, 1fr); grid-template-rows: 44dvh minmax(0, 1fr); height: 100dvh; }
-  #map { order: -1; height: 100%; }
+  #stage { order: -1; height: 100%; }
+  #modes button { padding: 0 10px; font-size: 15px; }
   #panel { height: 100%; }
   header { padding: 16px 20px; }
   h1 { font-size: 26px; }
