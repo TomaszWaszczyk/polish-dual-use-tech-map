@@ -1,3 +1,4 @@
+import { cityNames, SECTORS_EN, VOIVODESHIPS_EN } from './i18n';
 import { OWNERSHIP, SECTORS, TYPES } from './types';
 import type { Company, CompanyType, Ownership, Sector } from './types';
 
@@ -17,8 +18,17 @@ export const emptyFilters = (): Filters => ({
 export const fold = (s: string): string =>
   s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l');
 
-export const haystack = (c: Company): string =>
-  fold([c.name, c.legalName, c.city, c.voivodeship, c.description, SECTORS[c.sector], ...c.products].join(' '));
+const haystacks = new WeakMap<Company, string>();
+/** Tekst firmy w obu językach, żeby "drones" i "drony" działały niezależnie od wybranej wersji. */
+export function haystack(c: Company): string {
+  let text = haystacks.get(c);
+  if (text === undefined) {
+    text = fold([c.name, c.legalName, cityNames(c.city), c.voivodeship, VOIVODESHIPS_EN[c.voivodeship], c.description,
+      SECTORS[c.sector], SECTORS_EN[c.sector], ...c.products, c.en?.description, ...(c.en?.products ?? [])].join(' '));
+    haystacks.set(c, text);
+  }
+  return text;
+}
 
 /** Filtry opisujące samą firmę, bez miejsca i wyszukiwanego tekstu. */
 export const matchesProfile = (c: Company, f: Filters): boolean =>

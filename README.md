@@ -1,5 +1,7 @@
 # Mapa polskich firm defense tech i dual use
 
+**[Otwórz mapę](https://tomaszwaszczyk.github.io/polish-dual-use-tech-map/)** · **[Open the map in English](https://tomaszwaszczyk.github.io/polish-dual-use-tech-map/?lang=en)**
+
 Interaktywna mapa firm z siedzibą w Polsce, które pracują dla obronności albo rozwijają technologie podwójnego zastosowania. Każdy wpis ma źródła.
 
 ## Co potrafi
@@ -8,6 +10,7 @@ Interaktywna mapa firm z siedzibą w Polsce, które pracują dla obronności alb
 - wyszukiwanie po nazwie, mieście i produkcie, także bez polskich znaków
 - przełącznik **Firmy / Oferty pracy**: oferty stoją na mapie w mieście pracy i prowadzą do ogłoszenia
 - karta firmy: opis, produkty, siedziba, źródła
+- wersja polska i angielska (`?lang=en`), wyszukiwarka rozumie oba języki
 - link do aktualnego widoku (filtry i wybrana firma są w adresie URL)
 - eksport wyników do CSV
 
@@ -39,9 +42,13 @@ Dane zebrano z publicznych źródeł w grudniu 2026 przy pomocy agentów AI. Ka�
 
 ### Dodanie lub poprawienie firmy
 
-1. Dopisz wpis do `src/data/companies.json`, bez `lat`, `lng` i `precision`, z co najmniej jednym źródłem.
+1. Dopisz angielski opis i produkty pod tym samym `id` do `src/data/companies.en.json`, a wpis do `src/data/companies.json`, bez `lat`, `lng` i `precision`, z co najmniej jednym źródłem.
 2. Uruchom `npm run geocode`. Skrypt uzupełni współrzędne z usługi UUG (GUGiK). Gdy nie znajdzie adresu, wstawi środek miejscowości i `precision: "city"`.
 3. Uruchom `npm test`. Test sprawdza m.in. źródła i to, czy punkt leży we właściwym województwie.
+
+### Wersje językowe
+
+Teksty interfejsu są w `src/i18n.ts`, a angielskie opisy firm w `src/data/companies.en.json`. Tytuły ofert pracy zostają w języku ogłoszenia.
 
 ### Oferty pracy
 

@@ -1,17 +1,28 @@
 import './style.css';
 import data from './data/companies.json';
+import english from './data/companies.en.json';
 import { emptyFilters, filterCompanies, filtersFromParams, filtersToParams, toCsv } from './filter';
 import type { Filters } from './filter';
 import jobsData from './data/jobs.json';
+import { pickLang, TEXTS } from './i18n';
+import type { TextKey } from './i18n';
 import { activeOffers, filterOffers, isoDay, jobPoints, offerPoints, offersToCsv } from './jobs';
 import type { JobsFile, MapPoint, Offer } from './jobs';
 import { createMap } from './map';
 import type { MapView, Mode } from './map';
-import { plural } from './text';
-import { OWNERSHIP, SECTORS, TYPES } from './types';
-import type { Company, CompanyType, Ownership, Sector } from './types';
+import type { Company, CompanyType, Ownership, Sector, Translation } from './types';
 
-const all = (data as Company[]).slice().sort((a, b) => a.name.localeCompare(b.name, 'pl'));
+const params = new URLSearchParams(location.search);
+const LANG_KEY = 'lang';
+function savedLang(): string | null {
+  try { return localStorage.getItem(LANG_KEY); } catch { return null; }
+}
+const lang = pickLang(params.get('lang'), savedLang());
+const t = TEXTS[lang];
+
+const translations = english as Record<string, Translation>;
+const all = (data as Company[]).map((c) => ({ ...c, en: translations[c.id] }))
+ .sort((a, b) => a.name.localeCompare(b.name, 'pl'));
 const byId = new Map(all.map((c) => [c.id, c]));
 const jobs = jobsData as JobsFile;
 const offers = activeOffers(jobs.offers, isoDay(new Date()))
@@ -35,7 +46,23 @@ function link(url: string, text: string): HTMLElement {
 const hostOf = (url: string): string => {
   try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return url; }
 };
-const params = new URLSearchParams(location.search);
+/** Opis i produkty w języku strony; bez tłumaczenia zostaje polski oryginał. */
+const local = (c: Company): Translation => (lang === 'en' && c.en) || c;
+
+document.documentElement.lang = lang;
+document.title = t.title;
+document.querySelectorAll<HTMLElement>('[data-t]').forEach((el) => { el.textContent = t[el.dataset.t as TextKey]; });
+document.querySelectorAll<HTMLElement>('[data-t-label]').forEach((el) => {
+  el.setAttribute('aria-label', t[el.dataset.tLabel as TextKey]);
+});
+const other = lang === 'pl' ? 'en' : 'pl';
+const langLink = $<HTMLAnchorElement>('lang');
+langLink.textContent = other === 'en' ? 'English' : 'Polski';
+langLink.lang = langLink.hreflang = other;
+langLink.addEventListener('click', () => {
+  try { localStorage.setItem(LANG_KEY, other); } catch { /* wybór zostaje tylko w adresie */ }
+});
+
 let filters: Filters = filtersFromParams(params);
 let current: Company | null = byId.get(params.get('firma') ?? '') ?? null;
 let group: string[] | null = null;
@@ -48,12 +75,12 @@ const owner = $<HTMLSelectElement>('owner');
 const list = $('list');
 const detail = $('detail');
 
-for (const name of [...new Set([...all, ...offers.flatMap((o) => o.places)].map((x) => x.voivodeship))].sort((a, b) => a.localeCompare(b, 'pl'))) {
-  woj.append(new Option(name, name));
+for (const name of [...new Set([...all, ...offers.flatMap((o) => o.places)].map((x) => x.voivodeship))].sort((a, b) => t.region(a).localeCompare(t.region(b), lang))) {
+  woj.append(new Option(t.region(name), name));
 }
-for (const [k, label] of Object.entries(OWNERSHIP)) owner.append(new Option(label, k));
+for (const [k, label] of Object.entries(t.ownerships)) owner.append(new Option(label, k));
 
-for (const [k, label] of [['', 'Wszystkie'], ...Object.entries(TYPES)]) {
+for (const [k, label] of [['', t.all], ...Object.entries(t.types)]) {
   const b = h('button', `type ${k}`) as HTMLButtonElement;
   b.type = 'button';
   b.dataset.type = k;
@@ -61,7 +88,7 @@ for (const [k, label] of [['', 'Wszystkie'], ...Object.entries(TYPES)]) {
   b.addEventListener('click', () => { filters.type = k as CompanyType | ''; update(); });
   $('types').append(b);
 }
-for (const [k, label] of Object.entries(SECTORS)) {
+for (const [k, label] of Object.entries(t.sectors)) {
   const b = h('button', 'chip') as HTMLButtonElement;
   b.type = 'button';
   b.dataset.sector = k;
@@ -79,7 +106,7 @@ function row(c: Company): HTMLElement {
   const b = h('button', `row ${c.type}`) as HTMLButtonElement;
   b.type = 'button';
   const text = h('span');
-  text.append(h('strong', '', c.name), h('small', '', `${c.city} · ${SECTORS[c.sector]}`));
+  text.append(h('strong', '', c.name), h('small', '', `${t.city(c.city)} · ${t.sectors[c.sector]}`));
   b.append(h('i'), text);
   b.addEventListener('click', () => select(c));
   li.append(b);
@@ -87,11 +114,10 @@ function row(c: Company): HTMLElement {
 }
 
 const cityList = (o: Offer): string => {
-  const cities = o.places.map((p) => p.city);
-  const shown = cities.length > 3 ? `${cities.slice(0, 3).join(', ')} i ${cities.length - 3} więcej` : cities.join(', ');
-  return [shown, o.remote ? 'zdalnie' : ''].filter(Boolean).join(' · ') || 'Miejsce pracy nie podane';
+  const cities = o.places.map((p) => t.city(p.city));
+  const shown = cities.length > 3 ? `${cities.slice(0, 3).join(', ')} ${t.more(cities.length - 3)}` : cities.join(', ');
+  return [shown, o.remote ? t.remote : ''].filter(Boolean).join(' · ') || t.noPlace;
 };
-const plDate = (iso: string): string => iso.split('-').reverse().join('.');
 
 function offerItem(o: Offer, withCompany: boolean): HTMLElement {
   const c = byId.get(o.companyId)!;
@@ -107,16 +133,16 @@ function offerItem(o: Offer, withCompany: boolean): HTMLElement {
     });
     li.append(b);
   }
-  li.append(h('small', '', [cityList(o), o.postedAt && `dodano ${plDate(o.postedAt)}`, o.expiresAt && `do ${plDate(o.expiresAt)}`].filter(Boolean).join(' · ')));
+  li.append(h('small', '', [cityList(o), o.postedAt && t.posted(o.postedAt), o.expiresAt && t.until(o.expiresAt)].filter(Boolean).join(' · ')));
   return li;
 }
 
 function showDetail(c: Company): void {
-  const back = h('button', 'back', mode === 'jobs' ? '← Lista ofert' : '← Lista firm') as HTMLButtonElement;
+  const back = h('button', 'back', mode === 'jobs' ? t.backJobs : t.backFirms) as HTMLButtonElement;
   back.type = 'button';
   back.addEventListener('click', () => select(null));
   const kind = h('p', `kind ${c.type}`);
-  kind.append(h('i'), h('span', '', `${TYPES[c.type]} · ${SECTORS[c.sector]}`));
+  kind.append(h('i'), h('span', '', `${t.types[c.type]} · ${t.sectors[c.sector]}`));
 
   const facts = h('dl');
   const fact = (k: string, v: string | HTMLElement): void => {
@@ -124,33 +150,34 @@ function showDetail(c: Company): void {
     dd.append(v);
     facts.append(h('dt', '', k), dd);
   };
-  fact('Siedziba', [c.address, [c.postalCode, c.city].filter(Boolean).join(' ')].filter(Boolean).join(', '));
-  fact('Województwo', c.voivodeship);
-  if (c.legalName) fact('Nazwa prawna', c.legalName);
-  if (c.founded) fact('Rok założenia', String(c.founded));
-  fact('Własność', OWNERSHIP[c.ownership]);
-  if (c.website) fact('Strona', link(c.website, hostOf(c.website)));
+  fact(t.headquarters, [c.address, [c.postalCode, c.city].filter(Boolean).join(' ')].filter(Boolean).join(', '));
+  fact(t.voivodeship, t.region(c.voivodeship));
+  if (c.legalName) fact(t.legalName, c.legalName);
+  if (c.founded) fact(t.founded, String(c.founded));
+  fact(t.ownership, t.ownerships[c.ownership]);
+  if (c.website) fact(t.website, link(c.website, hostOf(c.website)));
 
   const careers = jobs.careers[c.id];
-  if (careers) fact('Kariera', link(careers, hostOf(careers)));
+  if (careers) fact(t.careers, link(careers, hostOf(careers)));
 
   const products = h('ul', 'products');
-  c.products.forEach((p) => products.append(h('li', '', p)));
+  const { description, products: productNames } = local(c);
+  productNames.forEach((p) => products.append(h('li', '', p)));
   const sources = h('ul', 'sources');
   c.sources.forEach((s) => { const li = h('li'); li.append(link(s, hostOf(s))); sources.append(li); });
 
-  detail.replaceChildren(back, kind, h('h2', '', c.name), h('p', '', c.description));
+  detail.replaceChildren(back, kind, h('h2', '', c.name), h('p', '', description));
   const own = offers.filter((o) => o.companyId === c.id);
   if (own.length) {
     const ul = h('ul', 'offers');
     ul.append(...own.map((o) => offerItem(o, false)));
-    detail.append(h('h3', '', `Oferty pracy (${own.length})`), ul, h('p', 'stamp', `Stan na ${plDate(jobs.collectedAt)}`));
+    detail.append(h('h3', '', `${t.jobs} (${own.length})`), ul, h('p', 'stamp', t.asOf(jobs.collectedAt)));
   }
-  if (c.products.length) detail.append(h('h3', '', 'Produkty i kompetencje'), products);
+  if (productNames.length) detail.append(h('h3', '', t.products), products);
   detail.append(facts);
-  if (c.precision === 'city') detail.append(h('p', 'note', 'Położenie przybliżone: punkt wskazuje miejscowość, nie adres.'));
-  if (!c.verified) detail.append(h('p', 'note', 'Wpis nie został potwierdzony w drugim sprawdzeniu.'));
-  detail.append(h('h3', '', 'Źródła'), sources);
+  if (c.precision === 'city') detail.append(h('p', 'note', t.approximate));
+  if (!c.verified) detail.append(h('p', 'note', t.unverified));
+  detail.append(h('h3', '', t.sources), sources);
 }
 
 const countFor = (f: Filters): number =>
@@ -190,16 +217,16 @@ function render(): void {
     b.querySelector('b')!.textContent = String(n);
   });
   if (search.value !== filters.query) search.value = filters.query;
-  search.placeholder = mode === 'jobs' ? 'Stanowisko, firma, miasto' : 'Nazwa, miasto, produkt';
+  search.placeholder = mode === 'jobs' ? t.searchJobs : t.searchFirms;
   woj.value = filters.voivodeship;
   owner.value = filters.ownership;
 
   const items = listItems();
-  $('count').textContent = `${items.length} ${plural(items.length, mode)}${group ? ' w tym miejscu' : ''}`;
+  $('count').textContent = group ? t.here(items.length, mode) : t.count(items.length, mode);
   $('clear').hidden = !group && filtersToParams(filters).size === 0;
   list.replaceChildren(...items);
   if (!items.length) {
-    list.append(h('li', 'empty', `Brak ${plural(0, mode)} dla tych filtrów. Usuń część z nich albo wyczyść wszystkie.`));
+    list.append(h('li', 'empty', t.empty(mode)));
   }
   $('jobs-note').hidden = mode !== 'jobs';
 
@@ -209,6 +236,10 @@ function render(): void {
 
   const p = filtersToParams(filters, current?.id);
   if (mode === 'jobs') p.set('widok', 'oferty');
+  const swapped = new URLSearchParams(p);
+  swapped.set('lang', other);
+  langLink.href = `?${swapped}`;
+  if (lang !== 'pl') p.set('lang', lang);
   const qs = p.toString();
   history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
 }
@@ -236,7 +267,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-mode]').forEach((b) => {
     update();
   });
 });
-$('jobs-note').textContent = `Oferty zebrane ${plDate(jobs.collectedAt)} ze stron firm i serwisów z ogłoszeniami. Punkt wskazuje miasto pracy. Aktualność sprawdź w ogłoszeniu.`;
+$('jobs-note').textContent = t.jobsNote(jobs.collectedAt);
 
 search.addEventListener('input', () => { filters.query = search.value; update(); });
 woj.addEventListener('change', () => {
@@ -255,18 +286,18 @@ $('clear').addEventListener('click', () => {
 $('csv').addEventListener('click', () => {
   // BOM, żeby Excel poprawnie odczytał polskie znaki.
   const url = URL.createObjectURL(new Blob(['\ufeff', mode === 'jobs'
-    ? offersToCsv(filterOffers(offers, byId, filters), byId)
-    : toCsv(filterCompanies(all, filters))], { type: 'text/csv;charset=utf-8' }));
+    ? offersToCsv(filterOffers(offers, byId, filters), byId, lang)
+    : toCsv(filterCompanies(all, filters).map((c) => ({ ...c, ...local(c) })))], { type: 'text/csv;charset=utf-8' }));
   const a = document.createElement('a');
   a.href = url;
-  a.download = mode === 'jobs' ? 'oferty-pracy.csv' : 'firmy-defense-dual-use.csv';
+  a.download = mode === 'jobs' ? t.csvJobs : t.csvFirms;
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && current) select(null); });
 
 render();
-createMap($('map'), {
+createMap($('map'), lang, t, {
   onSelect: (id, at) => select(byId.get(id) ?? null, mode === 'jobs' ? at : undefined),
   onGroup: (keys) => { group = keys; current = null; render(); },
 }).then((v) => {
@@ -276,5 +307,5 @@ createMap($('map'), {
   if (current) select(current);
 }).catch((err: unknown) => {
   console.error(err);
-  $('map').append(h('p', 'map-error', 'Nie udało się uruchomić mapy (wymaga WebGL). Lista firm działa bez niej.'));
+  $('map').append(h('p', 'map-error', t.mapError));
 });

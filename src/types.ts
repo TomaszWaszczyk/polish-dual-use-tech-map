@@ -24,6 +24,11 @@ export type Sector = keyof typeof SECTORS;
 export type CompanyType = keyof typeof TYPES;
 export type Ownership = keyof typeof OWNERSHIP;
 
+export interface Translation {
+  description: string;
+  products: string[];
+}
+
 export interface Company {
   id: string;
   name: string;
@@ -46,4 +51,6 @@ export interface Company {
   precision: 'address' | 'city';
   /** true = wpis potwierdzony w drugim, niezależnym sprawdzeniu */
   verified: boolean;
+  /** Tłumaczenie z companies.en.json, dołączane przy starcie aplikacji. */
+  en?: Translation;
 }
