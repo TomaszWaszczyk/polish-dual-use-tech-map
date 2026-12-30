@@ -34,12 +34,19 @@
         <button id="clear" type="button">Wyczyść filtry</button>
         <button id="csv" type="button">Pobierz CSV</button>
       </div>
+      <p id="jobs-note" class="about" hidden></p>
       <ul id="list"></ul>
       <p class="about">Defense tech: główna działalność dla wojska i służb. Dual use: technologia cywilna z udokumentowanym zastosowaniem wojskowym. Dane z publicznych źródeł, stan na grudzień 2026. Lista nie jest kompletna.</p>
     </section>
     <article id="detail" hidden></article>
   </main>
-  <div id="map" role="region" aria-label="Mapa firm"></div>
+  <div id="stage">
+    <div id="modes" role="group" aria-label="Co pokazuje mapa">
+      <button type="button" data-mode="firms">Firmy <b></b></button>
+      <button type="button" data-mode="jobs">Oferty pracy <b></b></button>
+    </div>
+    <div id="map" role="region" aria-label="Mapa"></div>
+  </div>
   <script type="module" src="/src/main.ts"></script>
 </body>
 </html>

@@ -17,16 +17,20 @@ export const emptyFilters = (): Filters => ({
 export const fold = (s: string): string =>
   s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l');
 
-const haystack = (c: Company): string =>
+export const haystack = (c: Company): string =>
   fold([c.name, c.legalName, c.city, c.voivodeship, c.description, SECTORS[c.sector], ...c.products].join(' '));
+
+/** Filtry opisujące samą firmę, bez miejsca i wyszukiwanego tekstu. */
+export const matchesProfile = (c: Company, f: Filters): boolean =>
+  (!f.type || c.type === f.type) &&
+  (!f.sectors.length || f.sectors.includes(c.sector)) &&
+  (!f.ownership || c.ownership === f.ownership);
 
 export function filterCompanies(all: Company[], f: Filters): Company[] {
   const words = fold(f.query).split(/\s+/).filter(Boolean);
   return all.filter((c) => {
-    if (f.type && c.type !== f.type) return false;
-    if (f.sectors.length && !f.sectors.includes(c.sector)) return false;
+    if (!matchesProfile(c, f)) return false;
     if (f.voivodeship && c.voivodeship !== f.voivodeship) return false;
-    if (f.ownership && c.ownership !== f.ownership) return false;
     if (!words.length) return true;
     const text = haystack(c);
     return words.every((w) => text.includes(w));
@@ -56,9 +60,11 @@ export function filtersFromParams(p: URLSearchParams): Filters {
   };
 }
 
+export const quoteCsv = (v: unknown): string =>
+  `"${String(Array.isArray(v) ? v.join(' | ') : v ?? '').replace(/"/g, '""')}"`;
+
 export function toCsv(list: Company[]): string {
   const cols = ['name', 'legalName', 'type', 'sector', 'city', 'address', 'postalCode', 'voivodeship', 'founded',
     'website', 'ownership', 'description', 'products', 'sources', 'lat', 'lng', 'precision', 'verified'] as const;
-  const cell = (v: unknown): string => `"${String(Array.isArray(v) ? v.join(' | ') : v ?? '').replace(/"/g, '""')}"`;
-  return [cols.join(','), ...list.map((c) => cols.map((k) => cell(c[k])).join(','))].join('\r\n');
+  return [cols.join(','), ...list.map((c) => cols.map((k) => quoteCsv(c[k])).join(','))].join('\r\n');
 }

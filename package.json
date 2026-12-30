@@ -8,7 +8,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "geocode": "node scripts/geocode.mjs"
+    "geocode": "node scripts/geocode.mjs",
+    "check-jobs": "node scripts/check-jobs.mjs"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^6.0.2",
