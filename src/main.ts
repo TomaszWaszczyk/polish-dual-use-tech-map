@@ -9,7 +9,7 @@ import type { TextKey } from './i18n';
 import { activeOffers, filterOffers, isoDay, jobPoints, offerPoints, offersToCsv } from './jobs';
 import type { JobsFile, MapPoint, Offer } from './jobs';
 import { createMap } from './map';
-import type { MapView, Mode } from './map';
+import type { Camera, MapView, Mode } from './map';
 import type { Company, CompanyType, Ownership, Sector, Translation } from './types';
 
 const params = new URLSearchParams(location.search);
@@ -55,13 +55,28 @@ document.querySelectorAll<HTMLElement>('[data-t]').forEach((el) => { el.textCont
 document.querySelectorAll<HTMLElement>('[data-t-label]').forEach((el) => {
   el.setAttribute('aria-label', t[el.dataset.tLabel as TextKey]);
 });
-const other = lang === 'pl' ? 'en' : 'pl';
-const langLink = $<HTMLAnchorElement>('lang');
-langLink.textContent = other === 'en' ? 'English' : 'Polski';
-langLink.lang = langLink.hreflang = other;
-langLink.addEventListener('click', () => {
-  try { localStorage.setItem(LANG_KEY, other); } catch { /* wybór zostaje tylko w adresie */ }
+const CAMERA_KEY = 'camera';
+const langLinks = document.querySelectorAll<HTMLAnchorElement>('#lang a');
+langLinks.forEach((a) => {
+  if (a.dataset.lang === lang) a.setAttribute('aria-current', 'true');
+  a.addEventListener('click', (e) => {
+    if (a.dataset.lang === lang) { e.preventDefault(); return; }
+    // Otwarcie w nowej karcie nie zmienia wyboru w bieżącej.
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    try {
+      localStorage.setItem(LANG_KEY, a.dataset.lang!);
+      if (view) sessionStorage.setItem(CAMERA_KEY, JSON.stringify(view.camera()));
+    } catch { /* wybór zostaje tylko w adresie */ }
+  });
 });
+/** Widok mapy sprzed zmiany języka; używany raz. */
+function takeCamera(): Camera | null {
+  try {
+    const raw = sessionStorage.getItem(CAMERA_KEY);
+    sessionStorage.removeItem(CAMERA_KEY);
+    return raw ? (JSON.parse(raw) as Camera) : null;
+  } catch { return null; }
+}
 
 let filters: Filters = filtersFromParams(params);
 let current: Company | null = byId.get(params.get('firma') ?? '') ?? null;
@@ -236,9 +251,11 @@ function render(): void {
 
   const p = filtersToParams(filters, current?.id);
   if (mode === 'jobs') p.set('widok', 'oferty');
-  const swapped = new URLSearchParams(p);
-  swapped.set('lang', other);
-  langLink.href = `?${swapped}`;
+  langLinks.forEach((a) => {
+    const target = new URLSearchParams(p);
+    target.set('lang', a.dataset.lang!);
+    a.href = `?${target}`;
+  });
   if (lang !== 'pl') p.set('lang', lang);
   const qs = p.toString();
   history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
@@ -297,14 +314,16 @@ $('csv').addEventListener('click', () => {
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && current) select(null); });
 
 render();
-createMap($('map'), lang, t, {
+const camera = takeCamera();
+createMap($('map'), lang, t, camera, {
   onSelect: (id, at) => select(byId.get(id) ?? null, mode === 'jobs' ? at : undefined),
   onGroup: (keys) => { group = keys; current = null; render(); },
 }).then((v) => {
   view = v;
   v.setPoints(points(), mode);
-  if (filters.voivodeship) v.highlightVoivodeship(filters.voivodeship);
-  if (current) select(current);
+  if (filters.voivodeship) v.highlightVoivodeship(filters.voivodeship, !camera);
+  if (current && camera) v.select(current.id);
+  else if (current) select(current);
 }).catch((err: unknown) => {
   console.error(err);
   $('map').append(h('p', 'map-error', t.mapError));

@@ -60,21 +60,23 @@ export interface MapHandlers {
   onGroup(keys: string[]): void;
 }
 
+export interface Camera { center: [number, number]; zoom: number }
+
 export interface MapView {
+  camera(): Camera;
   setPoints(list: MapPoint[], mode: Mode): void;
   select(companyId: string): void;
   flyTo(at: [number, number], exact: boolean): void;
-  highlightVoivodeship(name: string): void;
+  highlightVoivodeship(name: string, fit?: boolean): void;
   reset(): void;
 }
 
-export async function createMap(container: HTMLElement, lang: Lang, t: Texts, on: MapHandlers): Promise<MapView> {
+export async function createMap(container: HTMLElement, lang: Lang, t: Texts, camera: Camera | null, on: MapHandlers): Promise<MapView> {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const map: MlMap = new maplibregl.Map({
     container,
     style: await loadStyle(lang),
-    bounds: BOUNDS,
-    fitBoundsOptions: { padding: padding() },
+    ...(camera ?? { bounds: BOUNDS, fitBoundsOptions: { padding: padding() } }),
     minZoom: 4,
     maxZoom: 17,
     dragRotate: false,
@@ -194,10 +196,14 @@ export async function createMap(container: HTMLElement, lang: Lang, t: Texts, on
     flyTo(at, exact) {
       map.flyTo({ center: at, zoom: Math.max(map.getZoom(), exact ? 14 : 11), animate: !reduced, duration: 1400 });
     },
-    highlightVoivodeship(name) {
+    camera() {
+      const { lng, lat } = map.getCenter();
+      return { center: [lng, lat], zoom: map.getZoom() };
+    },
+    highlightVoivodeship(name, fit = true) {
       map.setFilter('woj-active', ['==', ['get', 'name'], name]);
       const f = (voivodeships as GeoJSON.FeatureCollection).features.find((x) => x.properties?.name === name);
-      if (!f) return;
+      if (!f || !fit) return;
       const b = new maplibregl.LngLatBounds();
       (f.geometry as GeoJSON.Polygon).coordinates[0].forEach((p) => b.extend(p as [number, number]));
       map.fitBounds(b, { padding: 40, animate: !reduced });
